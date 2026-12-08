@@ -97,6 +97,18 @@ A selection of interviews, media appearances, essays, research outreach, and pub
   </li>
 </ul>
 
+### Nexo Jornal
+
+<ul class="social-icons">
+
+  <li>
+    <a href="https://www.nexojornal.com.br/ensaio/2026/11/28/pesquisa-academica-brasil-texto-cientifico-publicacao-capes" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-newspaper" aria-hidden="true"></i>
+      Quem deve pagar pela publicação da ciência brasileira?
+    </a>
+  </li>
+</ul>
+
 ### Ciência Hoje
 
 <ul class="social-icons">
