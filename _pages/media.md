@@ -97,6 +97,18 @@ A selection of interviews, media appearances, essays, research outreach, and pub
   </li>
 </ul>
 
+### Ciência Hoje
+
+<ul class="social-icons">
+
+  <li>
+    <a href="https://cienciahoje.org.br/artigo/por-que-precisamos-de-supercomputadores/" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-newspaper" aria-hidden="true"></i>
+      Por que precisamos de supercomputadores?
+    </a>
+  </li>
+</ul>
+
 ### A Lanterna
 
 <ul class="social-icons">
