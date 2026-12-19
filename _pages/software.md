@@ -13,11 +13,12 @@ author_profile: true
 {% assign softwares = site.software | sort: "title" %}
 
 {% for soft in softwares %}
+{% assign logo_w = soft.logo_width | default: 150 %}
 <table style="width:100%; margin-bottom: 15px; border-collapse:collapse; border: none; table-layout: fixed; border-spacing: 0;">
   <tr>
     <!-- Software Logo -->
-    <td style="width: 150px; text-align: center; vertical-align: middle; border: none;">
-      <img src="{{ soft.logo }}" alt="{{ Logo }} logo" style="width: 150px; height: auto;">
+    <td style="width: {{ logo_w }}px; text-align: center; vertical-align: middle; border: none;">
+      <img src="{{ soft.logo }}" alt="{{ Logo }} logo" style="width: {{ logo_w }}px; height: auto;">
     </td>
 
     <!-- Software Name & Description -->
