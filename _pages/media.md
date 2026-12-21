@@ -178,13 +178,6 @@ A selection of essays, research outreach, interviews, media appearances, and pub
   </li>
 
   <li>
-    <a href="https://www.youtube.com/watch?v=n0UVq0yNqeY" target="_blank" rel="noopener noreferrer">
-      <i class="fab fa-youtube" aria-hidden="true"></i>
-      Me conta aí! - Quando o plástico envelhece: a ciência da durabilidade dos polímeros — <em>Rádio UERJ</em>
-    </a>
-  </li>
-
-  <li>
     <a href="https://radio.ufrj.br/programas/fio-da-meada_2/56130422" target="_blank" rel="noopener noreferrer">
       <i class="fas fa-microphone" aria-hidden="true"></i>
       Desinformação criada por inteligência artificial — <em>Rádio UFRJ</em>
@@ -263,6 +256,13 @@ A selection of essays, research outreach, interviews, media appearances, and pub
 ## Science & Technology Outreach
 
 <ul class="social-icons">
+
+  <li>
+    <a href="https://www.youtube.com/watch?v=n0UVq0yNqeY" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-youtube" aria-hidden="true"></i>
+      Me conta aí! - Quando o plástico envelhece: a ciência da durabilidade dos polímeros — <em>Rádio UERJ</em>
+    </a>
+  </li>
 
   <li>
     <a href="https://www.youtube.com/watch?v=Uwxwer7ck4w" target="_blank" rel="noopener noreferrer">
