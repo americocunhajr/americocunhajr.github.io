@@ -43,7 +43,7 @@ A selection of essays, research outreach, interviews, media appearances, and pub
 <ul class="social-icons">
 
   <li>
-    <a href="https://doi.org/10.64628/ADE.ah5fj3nmq" target="_blank" rel="noopener noreferrer">
+    <a href="https://theconversation.com/previsao-de-sam-altman-de-avancar-mil-anos-de-ciencia-em-apenas-um-ano-e-apenas-argumento-de-venda-299247" target="_blank" rel="noopener noreferrer">
       <i class="fas fa-newspaper" aria-hidden="true"></i>
       Previsão de Sam Altman de avançar mil anos de Ciência em apenas um ano é apenas argumento de venda
     </a>
