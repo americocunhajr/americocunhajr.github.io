@@ -12,7 +12,7 @@ author_profile: true
 A selection of essays, research outreach, interviews, media appearances, and public-facing discussions on science, technology, mathematics, and their broader implications.
 
 
-## Essays & Commentary
+## Essays, Opinions & Commentary
 
 ### SIAM News
 
