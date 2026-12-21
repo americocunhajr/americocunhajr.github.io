@@ -9,79 +9,8 @@ author_profile: true
 
 ---
 
-A selection of interviews, media appearances, essays, research outreach, and public-facing discussions on science, technology, mathematics, and their broader implications.
+A selection of essays, research outreach, interviews, media appearances, and public-facing discussions on science, technology, mathematics, and their broader implications.
 
-## Interviews & Media
-
-<ul class="social-icons">
-
-  <li>
-    <a href="https://youtu.be/H76Dth1O8NY?si=Zn9yipmZo0I81KjF" target="_blank" rel="noopener noreferrer">
-      <i class="fab fa-youtube" aria-hidden="true"></i>
-      Advances in Computational Science — <em>The Quantum Record</em>
-    </a>
-  </li>
-  
-  <li>
-    <a href="https://spectrum.ieee.org/brazil-quantum" target="_blank" rel="noopener noreferrer">
-      <i class="fas fa-microphone" aria-hidden="true"></i>
-      Brazil Seeks Its Quantum State — <em>IEEE Spectrum</em>
-    </a>
-  </li>
-
-  <li>
-    <a href="https://www.youtube.com/watch?v=n0UVq0yNqeY" target="_blank" rel="noopener noreferrer">
-      <i class="fab fa-youtube" aria-hidden="true"></i>
-      Me conta aí! - Quando o plástico envelhece: a ciência da durabilidade dos polímeros — <em>Rádio UERJ</em>
-    </a>
-  </li>
-
-  <li>
-    <a href="https://radio.ufrj.br/programas/fio-da-meada_2/56130422" target="_blank" rel="noopener noreferrer">
-      <i class="fas fa-microphone" aria-hidden="true"></i>
-      Desinformação criada por inteligência artificial — <em>Rádio UFRJ</em>
-    </a>
-  </li>
-
-  <li>
-    <a href="https://indd.adobe.com/view/8ed7515e-aefd-4c1f-a225-a0cbc6a3e897" target="_blank" rel="noopener noreferrer">
-      <i class="fas fa-newspaper" aria-hidden="true"></i>
-      ChatGPT e Inteligência Artificial: A revolução e seus impactos na sociedade e no mercado de trabalho — <em>Revista Ângulos</em>
-    </a>
-  </li>
-
-</ul>
-
----
-
-## Research in the Media
-
-<ul class="social-icons">
-
-  <li>
-    <a href="https://pubs.aip.org/aip/sci/article/2022/10/101109/2844601/Statistical-framework-picks-out-starting-dates-and" target="_blank" rel="noopener noreferrer">
-      <i class="fas fa-flask" aria-hidden="true"></i>
-      Statistical framework picks out starting dates and possible triggers of COVID-19 waves — <em>AIP Scilight</em>
-    </a>
-  </li>
-
-  <li>
-    <a href="https://agencia.fapesp.br/grupo-desenvolve-ferramentas-para-dar-suporte-a-politicas-publicas-de-combate-a-pandemia/33892" target="_blank" rel="noopener noreferrer">
-      <i class="fas fa-flask" aria-hidden="true"></i>
-      Grupo desenvolve ferramentas para dar suporte a políticas públicas de combate à pandemia — <em>Agência FAPESP</em>
-    </a>
-  </li>
-
-  <li>
-    <a href="https://www.colorado.edu/today/2020/05/05/scientists-develop-tool-improve-disease-model-accuracy" target="_blank" rel="noopener noreferrer">
-      <i class="fas fa-flask" aria-hidden="true"></i>
-      Scientists develop tool to improve disease model accuracy — <em>CU Boulder Today</em>
-    </a>
-  </li>
-
-</ul>
-
----
 
 ## Essays & Commentary
 
@@ -105,6 +34,18 @@ A selection of interviews, media appearances, essays, research outreach, and pub
     <a href="https://www.nexojornal.com.br/ensaio/2026/11/28/pesquisa-academica-brasil-texto-cientifico-publicacao-capes" target="_blank" rel="noopener noreferrer">
       <i class="fas fa-newspaper" aria-hidden="true"></i>
       Quem deve pagar pela publicação da ciência brasileira?
+    </a>
+  </li>
+</ul>
+
+### The Conversation Brasil
+
+<ul class="social-icons">
+
+  <li>
+    <a href="https://doi.org/10.64628/ADE.ah5fj3nmq" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-newspaper" aria-hidden="true"></i>
+      Previsão de Sam Altman de avançar mil anos de Ciência em apenas um ano é apenas argumento de venda
     </a>
   </li>
 </ul>
@@ -215,6 +156,78 @@ A selection of interviews, media appearances, essays, research outreach, and pub
     Página do autor na Revista Questão de Ciência
   </a>
 </p>
+
+---
+
+## Interviews & Media
+
+<ul class="social-icons">
+
+  <li>
+    <a href="https://youtu.be/H76Dth1O8NY?si=Zn9yipmZo0I81KjF" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-youtube" aria-hidden="true"></i>
+      Advances in Computational Science — <em>The Quantum Record</em>
+    </a>
+  </li>
+  
+  <li>
+    <a href="https://spectrum.ieee.org/brazil-quantum" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-microphone" aria-hidden="true"></i>
+      Brazil Seeks Its Quantum State — <em>IEEE Spectrum</em>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://www.youtube.com/watch?v=n0UVq0yNqeY" target="_blank" rel="noopener noreferrer">
+      <i class="fab fa-youtube" aria-hidden="true"></i>
+      Me conta aí! - Quando o plástico envelhece: a ciência da durabilidade dos polímeros — <em>Rádio UERJ</em>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://radio.ufrj.br/programas/fio-da-meada_2/56130422" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-microphone" aria-hidden="true"></i>
+      Desinformação criada por inteligência artificial — <em>Rádio UFRJ</em>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://indd.adobe.com/view/8ed7515e-aefd-4c1f-a225-a0cbc6a3e897" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-newspaper" aria-hidden="true"></i>
+      ChatGPT e Inteligência Artificial: A revolução e seus impactos na sociedade e no mercado de trabalho — <em>Revista Ângulos</em>
+    </a>
+  </li>
+
+</ul>
+
+---
+
+## Research in the Media
+
+<ul class="social-icons">
+
+  <li>
+    <a href="https://pubs.aip.org/aip/sci/article/2022/10/101109/2844601/Statistical-framework-picks-out-starting-dates-and" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-flask" aria-hidden="true"></i>
+      Statistical framework picks out starting dates and possible triggers of COVID-19 waves — <em>AIP Scilight</em>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://agencia.fapesp.br/grupo-desenvolve-ferramentas-para-dar-suporte-a-politicas-publicas-de-combate-a-pandemia/33892" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-flask" aria-hidden="true"></i>
+      Grupo desenvolve ferramentas para dar suporte a políticas públicas de combate à pandemia — <em>Agência FAPESP</em>
+    </a>
+  </li>
+
+  <li>
+    <a href="https://www.colorado.edu/today/2020/05/05/scientists-develop-tool-improve-disease-model-accuracy" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-flask" aria-hidden="true"></i>
+      Scientists develop tool to improve disease model accuracy — <em>CU Boulder Today</em>
+    </a>
+  </li>
+
+</ul>
 
 ---
 
