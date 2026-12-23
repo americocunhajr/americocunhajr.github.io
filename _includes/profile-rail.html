@@ -1,0 +1,18 @@
+<aside class="ac-profile-rail" aria-label="Author profile">
+  <a class="ac-profile-photo" href="{{ '/' | relative_url }}" aria-label="{{ site.author.name | default: site.title | escape }} — Home" title="{{ site.author.name | default: site.title | escape }}{% if site.author.bio %} — {{ site.author.bio | escape }}{% endif %}">
+    {% if site.author.avatar contains '://' %}
+      <img src="{{ site.author.avatar }}" alt="{{ site.author.name | default: site.title | escape }}">
+    {% else %}
+      <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name | default: site.title | escape }}">
+    {% endif %}
+  </a>
+  <nav class="ac-profile-links" aria-label="Personal and academic profiles">
+    {% if site.author.lattes %}<a href="{{ site.author.lattes }}" aria-label="Curriculum Vitae (Lattes)" title="Curriculum Vitae (Lattes)" target="_blank" rel="noopener">Lattes</a>{% endif %}
+    {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}" aria-label="Google Scholar" title="Google Scholar" target="_blank" rel="noopener">Scholar</a>{% endif %}
+    {% if site.author.researchgate %}<a href="{{ site.author.researchgate }}" aria-label="ResearchGate" title="ResearchGate" target="_blank" rel="noopener">RGate</a>{% endif %}
+    {% if site.author.orcid %}<a href="{{ site.author.orcid }}" aria-label="ORCID" title="ORCID" target="_blank" rel="noopener">ORCID</a>{% endif %}
+    {% if site.author.linkedin %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
+    {% if site.author.youtube %}<a href="https://www.youtube.com/@{{ site.author.youtube }}" aria-label="YouTube" title="YouTube" target="_blank" rel="noopener">YouTube</a>{% endif %}
+    {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener">GitHub</a>{% endif %}
+  </nav>
+</aside>

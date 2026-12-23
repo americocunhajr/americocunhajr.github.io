@@ -10,9 +10,11 @@
 <meta property="og:description" content="{{ page.description | escape }}">
 <link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/site-chrome.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/responsive.css' | relative_url }}">
 </head>
-<body>
+<body class="ac-site-research">
 <a class="skip" href="#research-content">Skip to content</a>
+{% include profile-rail.html %}
 {% include masthead.html %}
 {{ content }}
 {% include footer.html %}
