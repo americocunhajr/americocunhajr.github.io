@@ -11,12 +11,19 @@
 <link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/site-chrome.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/responsive.css' | relative_url }}">
+<link rel="stylesheet" media="(min-width: 1024px)" href="{{ '/assets/css/academicons.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/research-sidebar.css' | relative_url }}">
 </head>
 <body class="ac-site-research">
 <a class="skip" href="#research-content">Skip to content</a>
 {% include profile-rail.html %}
 {% include masthead.html %}
-{{ content }}
+<div class="research-layout">
+  <aside class="research-desktop-profile" aria-label="Author profile">
+    {% include author-profile.html %}
+  </aside>
+  {{ content }}
+</div>
 {% include footer.html %}
 </body>
 </html>

@@ -1,0 +1,172 @@
+/* The research layout uses the same author-profile include as the other
+   sections. These narrowly scoped rules reproduce the desktop sidebar
+   without importing the legacy theme into the research articles. */
+.research-desktop-profile { display: none; }
+.research-layout { min-width: 0; }
+
+@font-face {
+  font-family: "Font Awesome 6 Brands";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../webfonts/fa-brands-400.woff2") format("woff2");
+}
+@media (min-width: 1024px) {
+  body.ac-site-research {
+    width: 100%;
+    margin-left: 0 !important;
+  }
+  .ac-site-research .ac-profile-rail { display: none; }
+
+  .research-layout {
+    width: min(1280px, 100%);
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+  }
+  .research-desktop-profile {
+    display: block;
+    position: sticky;
+    top: 40px;
+    align-self: start;
+    min-width: 0;
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    background: #1d2430;
+    border-right: 1px solid #354050;
+    padding: 20px 0 12px;
+    color: #e8edf3;
+    font: 400 20px/1.5 -apple-system, BlinkMacSystemFont, Roboto, "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+    opacity: .75;
+    transition: opacity .2s ease-in-out;
+  }
+  .research-desktop-profile:hover, .research-desktop-profile:focus-within { opacity: 1; }
+  .research-desktop-profile .author__avatar img {
+    display: block;
+    width: 110px;
+    max-width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    margin: 0;
+    border: 3px solid #3b82f6;
+    border-radius: 50%;
+    padding: 5px;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, .18);
+  }
+  .research-desktop-profile .author__name {
+    font: 700 1em/1.2 -apple-system, BlinkMacSystemFont, Roboto, "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+    color: #e8edf3;
+    letter-spacing: normal;
+    margin: 10px 0 0;
+  }
+  .research-desktop-profile .author__bio,
+  .research-desktop-profile .author__pronouns {
+    font-size: .75em;
+    line-height: 1.5;
+    color: #c3ccd7;
+    margin: 10px 0 20px;
+  }
+  .research-desktop-profile .author__urls-wrapper button { display: none; }
+  .research-desktop-profile .author__urls {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .research-desktop-profile .author__urls li {
+    display: block;
+    margin: 0 0 8px;
+    font-size: .75em;
+    line-height: 1.5;
+    color: #c3ccd7;
+  }
+  .research-desktop-profile .author__urls a {
+    display: block;
+    margin: 0 0 5px;
+    padding: 2px 5px 2px 0;
+    color: #c3ccd7;
+    font-size: 18px;
+    line-height: 1.5;
+    text-decoration: none;
+    overflow-wrap: break-word;
+  }
+  .research-desktop-profile .author__urls a:hover,
+  .research-desktop-profile .author__urls a:hover i {
+    color: #a6d4ff;
+    text-decoration: none;
+  }
+  .research-desktop-profile .author__urls i { margin-right: 8px; }
+  .research-desktop-profile .fab {
+    display: inline-block;
+    font-family: "Font Awesome 6 Brands";
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+  }
+  .research-desktop-profile .fa-fw { width: 1.25em; text-align: center; }
+  .research-desktop-profile .fa-researchgate::before { content: "\f3f8"; }
+  .research-desktop-profile .fa-linkedin::before { content: "\f08c"; }
+  .research-desktop-profile .fa-youtube::before { content: "\f167"; }
+  .research-desktop-profile .fa-github::before { content: "\f09b"; }
+
+  /* Reflow the editorial content to the column, rather than compressing
+     the full-page layout or allowing it to spill past the sidebar. */
+  .research-layout > main {
+    width: 100%;
+    min-width: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .research-layout > main .wrap { width: 100%; }
+  .research-layout .hero {
+    min-height: 460px;
+    grid-template-columns: 1.08fr .92fr;
+  }
+  .research-layout .hero-copy { padding: 34px 25px; }
+  .research-layout .hero h1 {
+    font-size: clamp(37px, 3.65vw, 60px);
+    line-height: 1.04;
+  }
+  .research-layout .article-shell {
+    padding-top: 32px;
+    padding-bottom: 60px;
+  }
+  .research-layout .article-head h1 { font-size: clamp(40px, 4.6vw, 66px); }
+  .research-layout .article-body {
+    grid-template-columns: minmax(0, 1fr) minmax(190px, 240px);
+    gap: 28px;
+  }
+  .research-layout .section-head { gap: 26px; }
+  .research-layout .guide-field { padding: 30px; }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .research-layout .applications-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .research-layout .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .research-layout .research-line { gap: 20px; padding: 22px; }
+  .research-layout .section-head h2 { font-size: 40px; }
+}
+
+@media (min-width: 1280px) {
+  .research-layout {
+    grid-template-columns: 278px minmax(0, 1fr);
+    gap: 22px;
+    padding: 0 22px;
+  }
+  .research-desktop-profile {
+    top: 44px;
+    max-height: calc(100vh - 88px);
+    padding-top: 22px;
+    font-size: 22px;
+  }
+}
+@media print {
+  .research-desktop-profile { display: none !important; }
+  .research-layout { display: block; width: 100%; padding: 0; }
+  .research-layout .article-body { display: block; }
+}
