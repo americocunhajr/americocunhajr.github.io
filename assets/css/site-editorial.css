@@ -1,0 +1,450 @@
+/* Shared editorial presentation for the personal website.
+   Existing content, links, media, and layout templates remain intact. */
+:root {
+  --ac-paper: #111820;
+  --ac-ink: #e4edf1;
+  --ac-text: #cbd9df;
+  --ac-muted: #aabdc8;
+  --ac-teal: #8bd4cd;
+  --ac-gold: #e0b779;
+  --ac-panel: #17232d;
+  --ac-line: #35444e;
+  --ac-serif: Georgia, "Times New Roman", serif;
+  --ac-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+html:has(body.ac-site-standard), html:has(body.ac-site-research) {
+  background: var(--ac-paper) !important;
+  color-scheme: dark;
+}
+body.ac-site-standard, body.ac-site-research {
+  background: var(--ac-paper) !important;
+  color: var(--ac-ink) !important;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+body.ac-site-standard { font-family: var(--ac-sans); }
+body.ac-site-standard > .ac-site-footer,
+body.ac-site-research > .ac-site-footer { margin-top: auto; }
+.ac-site-header .ac-site-nav a { transition: color .15s ease; }
+.ac-site-header .ac-site-nav a:hover,
+.ac-site-footer .ac-site-profiles a:hover { color: var(--ac-teal) !important; }
+
+/* Identical profile component on every desktop section. The narrow-screen
+   rail, its dimensions, and its labels are inherited unchanged. */
+@media (min-width: 1024px) {
+  body.ac-site-standard, body.ac-site-research { width: 100%; margin-left: 0 !important; }
+  .ac-site-standard .ac-profile-rail, .ac-site-research .ac-profile-rail { display: none; }
+  .ac-site-standard #main,
+  .ac-site-research .research-layout {
+    width: min(1280px, 100%);
+    max-width: 1280px;
+    min-width: 0;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+  }
+  .ac-site-standard #main:not(:has(> .sidebar)) { grid-template-columns: minmax(0, 1fr); }
+  .ac-site-standard #main::before, .ac-site-standard #main::after { content: none; display: none; }
+  .ac-site-standard #main > .page, .ac-site-standard #main > .archive,
+  .ac-site-standard #main > .splash {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+  }
+  .ac-site-standard #main > .page__related { grid-column: 2; min-width: 0; width: 100%; padding: 0; }
+  :is(.ac-site-standard #main > .ac-author-sidebar, .ac-site-research .research-desktop-profile) {
+    display: block;
+    position: sticky;
+    top: 24px;
+    align-self: start;
+    float: none;
+    width: 100%;
+    min-width: 0;
+    max-height: max(220px, calc(100vh - 162px));
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    margin: 28px 0 16px;
+    padding: 24px 14px 20px;
+    background: var(--ac-panel) !important;
+    border: 1px solid var(--ac-line) !important;
+    color: var(--ac-ink) !important;
+    font: 400 16px/1.5 var(--ac-sans);
+    opacity: 1;
+    scrollbar-width: thin;
+    scrollbar-color: #526b77 transparent;
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) > [itemscope] { margin: 0; }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__avatar {
+    display: block;
+    width: auto;
+    height: auto;
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__avatar img {
+    display: block;
+    width: 110px;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    margin: 0;
+    border: 2px solid #80c7c0 !important;
+    border-radius: 50%;
+    padding: 4px;
+    background: #101820;
+    box-shadow: 0 0 0 4px rgba(128,199,192,.13) !important;
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__content { display: block; padding: 0; line-height: 1.5; }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__name {
+    font: 700 21px/1.22 var(--ac-serif);
+    color: var(--ac-ink) !important;
+    letter-spacing: -.02em;
+    margin: 17px 0 0;
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) :is(.author__bio, .author__pronouns) {
+    font: 400 14px/1.55 var(--ac-sans);
+    color: var(--ac-muted) !important;
+    margin: 9px 0 18px;
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__urls-wrapper {
+    display: block; position: static; cursor: auto; z-index: auto; font-family: var(--ac-sans);
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__urls-wrapper button { display: none !important; }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__urls {
+    display: block; position: static; border: 0; background: transparent !important;
+    box-shadow: none; margin: 0; padding: 14px 0 0; border-top: 1px solid var(--ac-line);
+    list-style: none;
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__urls li {
+    display: block !important; margin: 0 !important; padding: 0;
+    font: 400 14px/1.4 var(--ac-sans);
+    color: var(--ac-muted) !important;
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__urls a {
+    display: flex; align-items: center; gap: 8px;
+    min-height: 38px; margin: 0; padding: 7px 3px;
+    color: var(--ac-text) !important;
+    font: 500 15px/1.35 var(--ac-sans);
+    text-decoration: none; border-radius: 3px;
+    overflow-wrap: anywhere;
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__urls i {
+    flex: 0 0 18px; width: 18px; text-align: center;
+    margin: 0; color: var(--ac-muted) !important;
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__urls a:hover,
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__urls a:focus-visible {
+    background: #20353f; color: var(--ac-teal) !important;
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__urls a:hover i {
+    color: var(--ac-teal) !important;
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__urls a:focus-visible {
+    outline: 2px solid var(--ac-gold); outline-offset: -2px;
+  }
+}
+@media (min-width: 1280px) {
+  .ac-site-standard #main, .ac-site-research .research-layout {
+    grid-template-columns: 278px minmax(0, 1fr); gap: 22px; padding: 0 22px;
+  }
+  :is(.ac-site-standard #main > .ac-author-sidebar, .ac-site-research .research-desktop-profile) {
+    padding: 26px 22px 22px;
+  }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__name { font-size: 23px; }
+  :is(.ac-author-sidebar, .research-desktop-profile) .author__urls a { font-size: 16px; }
+}
+
+/* Legacy page markup, restyled with the research section's typography,
+   colors and hierarchy. The title and every existing element remain. */
+.ac-site-standard #main { margin-bottom: 38px; }
+.ac-site-standard .page__inner-wrap {
+  float: none; width: 100%; margin: 0; padding: 28px 0 0;
+}
+.ac-site-standard #main > .archive,
+.ac-site-standard #main > .splash { padding-top: 28px; }
+.ac-site-standard .page__content, .ac-site-standard .archive {
+  font: 400 17px/1.75 var(--ac-sans);
+  color: var(--ac-text) !important;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ac-site-standard .page__title {
+  font: 700 clamp(36px,4.2vw,60px)/1.04 var(--ac-serif) !important;
+  letter-spacing: -.04em;
+  color: #f1f5f6 !important;
+  margin: 0 0 30px;
+  padding: 18px 0 22px;
+  border-bottom: 1px solid var(--ac-line);
+  position: relative;
+}
+.ac-site-standard .page__title::after {
+  content: ""; position: absolute; left: 0; bottom: -1px;
+  width: 60px; height: 2px; background: var(--ac-gold);
+}
+.ac-site-standard :is(.page__content,.archive) :is(h1,h2,h3,h4,h5,h6) {
+  color: var(--ac-ink) !important;
+  overflow-wrap: anywhere;
+  letter-spacing: -.02em;
+}
+.ac-site-standard :is(.page__content,.archive) h1:not(.page__title) {
+  font: 700 38px/1.16 var(--ac-serif); margin: 36px 0 15px;
+}
+.ac-site-standard :is(.page__content,.archive) h2 {
+  font: 700 31px/1.17 var(--ac-serif);
+  margin: 38px 0 16px;
+  padding: 16px 0 0;
+  border-top: 1px solid var(--ac-line);
+  border-bottom: 0;
+}
+.ac-site-standard :is(.page__content,.archive) h3 {
+  font: 650 21px/1.3 var(--ac-sans);
+  margin: 25px 0 10px;
+}
+.ac-site-standard :is(.page__content,.archive) h4 { font: 650 18px/1.4 var(--ac-sans); }
+.ac-site-standard :is(.page__content,.archive) p {
+  color: var(--ac-text) !important;
+  margin: 0 0 1.1em;
+  max-width: 78ch;
+}
+.ac-site-standard :is(.page__content,.archive) :is(li,td,th) { color: var(--ac-text) !important; }
+.ac-site-standard :is(.page__content,.archive) strong { color: var(--ac-ink); }
+.ac-site-standard :is(.page__content,.archive) a:not(.btn) {
+  color: var(--ac-teal) !important;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.ac-site-standard :is(.page__content,.archive) a:not(.btn):hover { color: #b7e7e2 !important; }
+.ac-site-standard :is(.page__content,.archive) a:focus-visible {
+  outline: 2px solid var(--ac-gold); outline-offset: 3px;
+}
+.ac-site-standard :is(.page__content,.archive) ul,
+.ac-site-standard :is(.page__content,.archive) ol { margin-bottom: 1.1em; }
+.ac-site-standard :is(.page__content,.archive) li { margin: 0 0 .42em; }
+.ac-site-standard :is(.page__content,.archive) hr {
+  border: 0; border-top: 1px solid var(--ac-line) !important;
+  margin: 30px 0;
+}
+.ac-site-standard .page__content > hr:first-child { margin: -31px 0 30px; border-color: transparent !important; }
+.ac-site-standard :is(.page__content,.archive) blockquote {
+  margin: 25px 0; padding: 16px 22px; background: var(--ac-panel);
+  border-left: 3px solid var(--ac-teal);
+  color: var(--ac-text); font-family: var(--ac-serif);
+}
+.ac-site-standard :is(.page__content,.archive) blockquote p:last-child { margin-bottom: 0; }
+.ac-site-standard :is(.page__content,.archive) img { max-width: 100%; height: auto; }
+.ac-site-standard :is(.page__content,.archive) :is(pre,.highlight) {
+  max-width: 100%; overflow-x: auto;
+}
+.ac-site-standard :is(.page__content,.archive) :is(code,pre) { background: #20313b !important; }
+.ac-site-standard :is(.page__content,.archive) .btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 36px; padding: 6px 11px;
+  margin: 6px 5px 1px 0;
+  border: 1px solid #55767b !important;
+  border-radius: 3px; background: #192f39 !important;
+  color: var(--ac-teal) !important;
+  font: 650 13px/1.4 var(--ac-sans) !important;
+  text-decoration: none !important; text-shadow: none;
+  white-space: normal; overflow-wrap: anywhere;
+}
+.ac-site-standard :is(.page__content,.archive) .btn:hover {
+  background: #26464d !important; border-color: var(--ac-teal) !important;
+}
+.ac-site-standard .page__meta { color: var(--ac-muted); }
+.ac-site-standard .archive__item {
+  border: 1px solid var(--ac-line) !important;
+  border-radius: 0;
+  background: var(--ac-panel) !important;
+  padding: 15px 18px;
+  margin-bottom: 10px;
+}
+.ac-site-standard .archive__item :is(h2,h3) {
+  font: 650 19px/1.4 var(--ac-sans); margin: 0; padding: 0; border: 0;
+}
+
+/* About and leadership: readable prose and generous section rhythm. */
+.ac-site-standard:is([data-ac-page="/"],[data-ac-page="/about/"],[data-ac-page="/leadership/"]) .page__content > p:first-of-type {
+  font: 400 23px/1.52 var(--ac-serif);
+  color: var(--ac-ink) !important;
+}
+
+/* Publication bibliography and software catalog: maintain the original
+   rows and order; grid is presentation only, and no assets are replaced. */
+.ac-site-standard:is([data-ac-page="/publications/"],[data-ac-page="/software/"]) .page__content table {
+  display: block;
+  box-sizing: border-box; width: 100% !important; max-width: 100% !important;
+  margin: 0 0 14px !important; border: 1px solid var(--ac-line) !important;
+  background: var(--ac-panel); border-collapse: separate !important;
+  table-layout: auto !important; overflow: visible !important;
+}
+.ac-site-standard:is([data-ac-page="/publications/"],[data-ac-page="/software/"]) .page__content table tbody {
+  display: block; width: 100%;
+}
+.ac-site-standard:is([data-ac-page="/publications/"],[data-ac-page="/software/"]) .page__content table tr {
+  display: grid; box-sizing: border-box; width: 100%;
+  gap: 18px; align-items: center; padding: 20px;
+  border: 0; min-width: 0;
+}
+.ac-site-standard[data-ac-page="/publications/"] .page__content table tr {
+  grid-template-columns: 25px minmax(0,1fr) minmax(110px,175px);
+}
+.ac-site-standard[data-ac-page="/software/"] .page__content table tr {
+  grid-template-columns: minmax(90px,145px) minmax(0,1fr);
+}
+.ac-site-standard:is([data-ac-page="/publications/"],[data-ac-page="/software/"],[data-ac-page="/NonlinearArt/"]) .page__content table td {
+  display: block; width: auto !important; max-width: 100% !important;
+  min-width: 0; height: auto !important; padding: 0 !important;
+  text-align: left !important; border: 0 !important;
+  vertical-align: top; overflow: visible !important;
+  white-space: normal; overflow-wrap: anywhere;
+  font: 400 15px/1.55 var(--ac-sans);
+}
+.ac-site-standard[data-ac-page="/publications/"] .page__content table td:first-child {
+  align-self: start; padding-top: 4px !important; font-size: 20px !important; color: var(--ac-teal) !important;
+}
+.ac-site-standard[data-ac-page="/publications/"] .page__content h2 {
+  font: 700 34px/1.15 var(--ac-serif) !important;
+  color: var(--ac-gold) !important; margin: 34px 0 18px !important;
+  padding: 0 0 11px !important; border: 0 !important;
+  border-bottom: 1px solid var(--ac-line) !important;
+}
+.ac-site-standard[data-ac-page="/publications/"] .page__content table td strong,
+.ac-site-standard[data-ac-page="/software/"] .page__content table h3 {
+  font: 650 18px/1.35 var(--ac-sans) !important;
+  color: var(--ac-ink) !important;
+  margin: 0 0 6px !important;
+}
+.ac-site-standard:is([data-ac-page="/publications/"],[data-ac-page="/software/"]) .page__content table span {
+  color: var(--ac-text) !important;
+  font-size: 14px !important; line-height: 1.6;
+}
+.ac-site-standard[data-ac-page="/publications/"] .page__content table td:last-child img {
+  display: block; width: 100% !important; max-width: 175px !important;
+  height: auto !important; max-height: 130px;
+  object-fit: contain; margin: 0 auto; border-radius: 2px !important;
+  background: #e5ece9;
+}
+.ac-site-standard[data-ac-page="/software/"] .page__content table td:first-child img {
+  display: block; width: 100% !important; height: auto !important;
+  max-height: 125px; object-fit: contain; margin: 0 auto;
+}
+.ac-site-standard[data-ac-page="/publications/"] .btn-links { margin-top: 5px; }
+
+/* Art: full-size existing images in editorial cards. Additional images of
+   the same mathematical object remain adjacent and clickable. */
+.ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container { display: block; width: 100%; }
+.ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table {
+  display: block; width: 100% !important; table-layout: auto !important;
+  border: 0 !important; margin: 0; overflow: visible !important;
+}
+.ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table tbody {
+  display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px;
+}
+.ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table tr {
+  display: grid; grid-template-columns: minmax(0,1fr);
+  align-items: center; padding: 16px; gap: 16px;
+  border: 1px solid var(--ac-line); background: var(--ac-panel);
+  min-width: 0; width: 100%;
+}
+.ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table tr:has(td:nth-child(2) p) {
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(145px,220px) minmax(0,1fr);
+}
+.ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table tr:not(:has(td:nth-child(2) p)) td:nth-child(2) {
+  display: none;
+}
+.ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table img {
+  display: block; width: 100% !important; max-width: 100% !important;
+  height: auto !important; max-height: 230px !important;
+  object-fit: contain; margin: 0 auto; border-radius: 2px !important;
+}
+.ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table td p { text-align: left !important; }
+.ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table td p:last-child { margin-bottom: 0; }
+.ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table td p strong { color: var(--ac-ink); font-weight: 700; }
+.ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table td small {
+  display: inline-block; color: var(--ac-muted); font-size: 13px; line-height: 1.6;
+}
+
+/* Media lists and quotations: consistent card treatment using original
+   text, icons, links and attribution. */
+.ac-site-standard[data-ac-page="/media/"] .page__content > p:first-of-type {
+  font: 400 23px/1.55 var(--ac-serif); color: var(--ac-ink) !important;
+}
+.ac-site-standard[data-ac-page="/media/"] .page__content ul.social-icons { padding: 0; margin: 12px 0 26px; }
+.ac-site-standard[data-ac-page="/media/"] .page__content ul.social-icons li {
+  list-style: none; margin: 0; border-bottom: 1px solid var(--ac-line);
+}
+.ac-site-standard[data-ac-page="/media/"] .page__content ul.social-icons a {
+  display: block; padding: 13px 14px;
+  font: 500 16px/1.55 var(--ac-sans);
+  background: var(--ac-panel); text-decoration: none;
+}
+.ac-site-standard[data-ac-page="/media/"] .page__content ul.social-icons a:hover { background: #20353f; }
+.ac-site-standard[data-ac-page="/media/"] .page__content ul.social-icons i {
+  color: var(--ac-muted); margin-right: 7px;
+}
+.ac-site-standard[data-ac-page="/media/"] .page__content > hr:not(:first-child) { margin: 30px 0 0; border-top: 0; }
+.ac-site-standard[data-ac-page="/quotes/"] .page__content > p {
+  box-sizing: border-box; max-width: none;
+  font: 400 21px/1.65 var(--ac-serif);
+  color: var(--ac-ink) !important;
+  background: var(--ac-panel);
+  border: 1px solid var(--ac-line); border-left: 3px solid #719d9c;
+  margin: 0 0 12px; padding: 20px 24px;
+}
+
+@media (max-width: 1023px) {
+  .ac-site-standard #main { margin-top: 0; }
+  .ac-site-standard .page__inner-wrap,
+  .ac-site-standard #main > .archive, .ac-site-standard #main > .splash { padding-top: 25px; }
+  .ac-site-standard :is(.page__content,.archive) .btn { min-height: 44px; }
+}
+@media (max-width: 780px) {
+  .ac-site-standard[data-ac-page="/publications/"] .page__content table tr {
+    grid-template-columns: 20px minmax(0,1fr); gap: 12px;
+  }
+  .ac-site-standard[data-ac-page="/publications/"] .page__content table td:last-child { grid-column: 2; }
+  .ac-site-standard[data-ac-page="/publications/"] .page__content table td:last-child img {
+    margin: 0; width: auto !important; max-width: 100% !important; max-height: 155px;
+  }
+}
+@media (max-width: 600px) {
+  .ac-site-standard #main { margin-bottom: 35px; }
+  .ac-site-standard .page__title {
+    font-size: clamp(29px,7vw,42px) !important;
+    margin-bottom: 24px; padding: 7px 0 17px;
+  }
+  .ac-site-standard .page__content > hr:first-child { margin: -25px 0 23px; }
+  .ac-site-standard .page__content, .ac-site-standard .archive { font-size: 16px; line-height: 1.68; }
+  .ac-site-standard :is(.page__content,.archive) h2 {
+    font-size: 25px; margin: 30px 0 13px; padding-top: 14px;
+  }
+  .ac-site-standard :is(.page__content,.archive) h3 { font-size: 19px; }
+  .ac-site-standard:is([data-ac-page="/"],[data-ac-page="/about/"],[data-ac-page="/leadership/"],[data-ac-page="/media/"]) .page__content > p:first-of-type { font-size: 20px; }
+  .ac-site-standard:is([data-ac-page="/publications/"],[data-ac-page="/software/"]) .page__content table tr { padding: 13px; gap: 12px; }
+  .ac-site-standard[data-ac-page="/software/"] .page__content table tr { grid-template-columns: minmax(0,1fr); }
+  .ac-site-standard[data-ac-page="/software/"] .page__content table td:first-child img {
+    width: auto !important; max-width: min(100%,160px) !important; max-height: 100px; margin: 0;
+  }
+  .ac-site-standard[data-ac-page="/publications/"] .page__content table tr { grid-template-columns: minmax(0,1fr); }
+  .ac-site-standard[data-ac-page="/publications/"] .page__content table td:last-child { grid-column: 1; }
+  body.ac-site-standard[data-ac-page="/publications/"] .page__content table td strong { font-size: 17px !important; color: var(--ac-ink) !important; }
+  .ac-site-standard[data-ac-page="/software/"] .page__content table h3 { font-size: 17px !important; }
+  .ac-site-standard[data-ac-page="/publications/"] .page__content h2 { font-size: 30px !important; }
+  .ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table tr:has(td:nth-child(2) p) { grid-template-columns: minmax(0,1fr); }
+  .ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table tbody { grid-template-columns: minmax(0,1fr); gap: 10px; }
+  .ac-site-standard[data-ac-page="/NonlinearArt/"] .gallery-container table tr { padding: 12px; }
+  .ac-site-standard[data-ac-page="/quotes/"] .page__content > p { font-size: 18px; padding: 16px 14px; }
+  .ac-site-standard[data-ac-page="/media/"] .page__content ul.social-icons a { font-size: 15px; padding: 12px 10px; }
+}
+@media print {
+  .ac-site-standard #main, .ac-site-research .research-layout { display: block; width: 100%; padding: 0; }
+  .ac-site-standard #main > .ac-author-sidebar, .ac-site-research .research-desktop-profile { display: none !important; }
+}

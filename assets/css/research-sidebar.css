@@ -109,7 +109,7 @@
     -webkit-font-smoothing: antialiased;
   }
   .research-desktop-profile .fa-fw { width: 1.25em; text-align: center; }
-  .research-desktop-profile .fa-researchgate::before { content: "\f3f8"; }
+  .research-desktop-profile .fa-researchgate::before { content: "\f4f8"; }
   .research-desktop-profile .fa-linkedin::before { content: "\f08c"; }
   .research-desktop-profile .fa-youtube::before { content: "\f167"; }
   .research-desktop-profile .fa-github::before { content: "\f09b"; }
