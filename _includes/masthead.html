@@ -1,23 +1,18 @@
-{% include base_path %}
-
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
-          {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+<header class="ac-site-header" role="banner">
+  <div class="ac-site-inner">
+    <a class="ac-site-brand" href="{{ '/about/' | relative_url }}">{{ site.title | escape }}</a>
+    <nav class="ac-site-nav" aria-label="Site navigation">
+      {% for item in site.data.navigation.main %}
+        {% assign section_length = item.url | size %}
+        {% assign page_section = page.url | slice: 0, section_length %}
+        {% assign active = false %}
+        {% if page.url == item.url or page_section == item.url %}
+          {% assign active = true %}
+        {% elsif page.url == "/" and item.url == "/about/" %}
+          {% assign active = true %}
+        {% endif %}
+        <a href="{{ item.url | relative_url }}"{% if active %} class="current" aria-current="{% if page.url == item.url or page.url == '/' %}page{% else %}true{% endif %}"{% endif %}>{{ item.title | escape }}</a>
+      {% endfor %}
+    </nav>
   </div>
-</div>
+</header>

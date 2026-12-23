@@ -9,13 +9,12 @@
 <meta property="og:title" content="{{ page.title | escape }} | {{ site.title | escape }}">
 <meta property="og:description" content="{{ page.description | escape }}">
 <link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/site-chrome.css' | relative_url }}">
 </head>
 <body>
 <a class="skip" href="#research-content">Skip to content</a>
-<header class="masthead"><div class="wrap"><a class="brand" href="/about/">Americo Cunha Jr</a><nav class="site-nav" aria-label="Site navigation">{% for item in site.data.navigation.main %}
-<a href="{{ item.url | relative_url }}"{% if item.url == "/research/" %} class="current" aria-current="true"{% endif %}>{{ item.title | escape }}</a>
-{% endfor %}</nav></div></header>
+{% include masthead.html %}
 {{ content }}
-<footer class="research-footer"><div class="wrap"><div><a class="brand" href="/about/">Americo Cunha Jr</a></div><nav class="footer-links" aria-label="Research profiles"><a href="https://busca-cv-lattes.cnpq.br/curriculo/5659403706694491">Lattes CV</a><a href="https://orcid.org/0000-0002-8342-0363">ORCID</a><a href="https://scholar.google.com/citations?user=4r36RpoAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/americocunhajr">GitHub</a></nav></div></footer>
+{% include footer.html %}
 </body>
 </html>
