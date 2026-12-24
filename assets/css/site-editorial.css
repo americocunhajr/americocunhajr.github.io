@@ -136,7 +136,7 @@ body.ac-site-research > .ac-site-footer { margin-top: auto; }
     overflow-wrap: anywhere;
   }
   :is(.ac-author-sidebar, .research-desktop-profile) .author__urls i {
-    flex: 0 0 18px; width: 18px; text-align: center;
+    flex: 0 0 18px; width: 18px; text-align: center; font-size: 18px;
     margin: 0; color: var(--ac-muted) !important;
   }
   :is(.ac-author-sidebar, .research-desktop-profile) .author__urls a:hover,

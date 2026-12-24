@@ -217,3 +217,16 @@ body.ac-site-standard:not(:has(#main .author__avatar)) {
 @media (max-width:600px) {
   .ac-profile-rail { font-size:11px; }
 }
+
+/* Retain the original academic and social logos in the compact author rail. */
+.ac-profile-links a { flex-direction: column; gap: 3px; }
+.ac-profile-links a > i { display: block; font-size: 18px; line-height: 1; margin: 0; color: inherit; }
+.ac-profile-links a > span { line-height: 1.1; }
+.ac-profile-links .fab {
+  font-family: "Font Awesome 6 Brands"; font-weight: 400; font-style: normal;
+  -webkit-font-smoothing: antialiased;
+}
+.ac-profile-links .fa-researchgate::before { content: "\f4f8"; }
+.ac-profile-links .fa-linkedin::before { content: "\f08c"; }
+.ac-profile-links .fa-youtube::before { content: "\f167"; }
+.ac-profile-links .fa-github::before { content: "\f09b"; }
