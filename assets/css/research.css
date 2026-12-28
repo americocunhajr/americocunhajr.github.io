@@ -86,3 +86,7 @@ a{color:#8bd4cd}
 .author-note{color:#a2b6c0}
 @media(max-width:760px){.hero-copy{padding:38px 26px 34px}.line-content p:not(.question),.app-card p,.bridge p,.more p{font-size:15px}}
 @media print{body{color:#142f3b;background:#fff}.hero,.research-line,.app-card,.guide-field,.guide-card,.related,.bridge{background:#fff;color:#142f3b;box-shadow:none}.hero h1,.hero h1 em,.hero .lead,.hero .eyebrow,.line-content h3,.line-content p:not(.question),.line-content .question,.app-card h3,.app-card p,.guide-card h3,.guide-card p,.pub-item .pub-title,.pub-item .pub-meta,.article-head h1,.article-head .intro,.article-text p,.article-text h2,.section-head p,.more h3,.more p,.bridge p,.guide-field .section-head p,.guide-heading{color:#142f3b}a,.pub-item .pub-link,.inline-links a{color:#126c64}}
+
+/* Keep the longer AI4Science research line's illustration compact and legible. */
+#line-ai4science .line-figure { align-self: center; }
+#line-ai4science .line-figure img { height: auto; }
