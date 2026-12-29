@@ -50,3 +50,18 @@ body.ac-site-research .foundation-core{text-align:center;padding:18px}
 body.ac-site-research .foundation-arrow{line-height:1.15;min-width:0}
 body.ac-site-research .foundation-arrow small{font-weight:600}
 @media(max-width:560px){body.ac-site-research .foundation-flow .foundation-nodes{grid-template-columns:1fr}}
+
+/* Keep the complete Waterbomb rendering and its signature visible at every viewport. */
+@media screen{
+  body.ac-site-research .waterbomb-banner{display:flex;flex-direction:column;align-items:stretch;justify-content:center;background:#0b121b}
+  body.ac-site-research .waterbomb-banner:before{display:none}
+  body.ac-site-research .waterbomb-banner>.research-figure-open{flex:1 1 auto;display:flex;align-items:center;justify-content:center;min-height:0}
+  body.ac-site-research .waterbomb-banner img{display:block;width:100%;height:auto;object-fit:contain;object-position:center}
+  body.ac-site-research .waterbomb-banner figcaption{position:static;text-align:right;margin:0;padding:9px 16px;max-width:none;background:#0b121b;color:#dce7e9;border-top:1px solid #35444e}
+  body.ac-site-research .waterbomb-banner .research-figure-actions{margin-top:0}
+}
+@media screen and (max-width:900px){
+  body.ac-site-research .waterbomb-banner{height:auto;min-height:0}
+  body.ac-site-research .waterbomb-banner>.research-figure-open{flex:none}
+  body.ac-site-research .waterbomb-banner img{height:auto;width:100%}
+}
