@@ -1,0 +1,26 @@
+/* Keep the picture wrapper layout-neutral, including within flex and grid cards. */
+.research-figure-picture{display:contents}
+@media screen {
+/* Approved dark-theme presentation. Original figures remain separate; print uses original image sources. */
+body.ac-site-research{--fig-panel:#101c25;--fig-line:#344957;--fig-caption:#b7c8d0}
+body.ac-site-research .line-figure,
+body.ac-site-research .big-figure,
+body.ac-site-research .app-pic{
+  background:var(--fig-panel);border-color:var(--fig-line);
+}
+body.ac-site-research .line-figure img,
+body.ac-site-research .app-pic img,
+body.ac-site-research .big-figure img{mix-blend-mode:normal;}
+body.ac-site-research .line-figure figcaption,
+body.ac-site-research .big-figure figcaption{
+  color:var(--fig-caption);border-color:var(--fig-line);
+}
+body.ac-site-research .diagram .flow-row{background:#1a2c37;color:#e3edf0;border:1px solid #39505d}
+body.ac-site-research .diagram .flow-row strong{color:#91d9d0}
+body.ac-site-research .diagram .node{
+  background:#233b46;color:#e2edf1;border-color:#567481
+}
+body.ac-site-research .diagram .flow-arrow{color:#95dfd2}
+body.ac-site-research .diagram .flow-row p{color:#b6cbd2}
+body.ac-site-research .diagram .flow-arrow small{color:#b6cbd2}
+}
