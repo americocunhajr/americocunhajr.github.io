@@ -42,3 +42,11 @@ body.ac-site-research .app-figure-actions{margin:0;padding:2px 12px 4px;backgrou
 @media print{
   body.ac-site-research .research-figure-actions{display:none}
 }
+
+/* Foundation-model pipeline: accessible, scalable HTML diagram. */
+body.ac-site-research .foundation-flow .foundation-nodes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+body.ac-site-research .foundation-flow .foundation-nodes .node{min-width:0;overflow-wrap:anywhere;hyphens:auto}
+body.ac-site-research .foundation-core{text-align:center;padding:18px}
+body.ac-site-research .foundation-arrow{line-height:1.15;min-width:0}
+body.ac-site-research .foundation-arrow small{font-weight:600}
+@media(max-width:560px){body.ac-site-research .foundation-flow .foundation-nodes{grid-template-columns:1fr}}
