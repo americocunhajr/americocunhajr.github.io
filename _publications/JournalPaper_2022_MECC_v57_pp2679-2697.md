@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1007/s11012-022-01542-4"
 arxiv: "https://arxiv.org/abs/2205.15079"
 hal: "https://hal.archives-ouvertes.fr/hal-03680269"
 image: "GraphicalAbstract_Paper_2022_MECC.png"
-layout: none
+layout: collection-record
 date: 2022-01-01
 collection: publications
 category: manuscripts

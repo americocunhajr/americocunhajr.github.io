@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1016/j.ijfatigue.2019.06.011"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-02158207"
 image: "GraphicalAbstract_Paper_2019_IJFATIGUE.png"
-layout: none
+layout: collection-record
 date: 2019-06-25
 collection: publications
 category: manuscripts

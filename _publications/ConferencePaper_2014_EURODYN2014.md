@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal-upec-upem.archives-ouvertes.fr/hal-01023516"
 image: "GraphicalAbstract_Conf_2014_EURODYN2014.png"
-layout: none
+layout: collection-record
 date: 2014-06-15
 collection: publications
 category: conferences

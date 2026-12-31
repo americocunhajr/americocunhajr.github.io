@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1016/j.ijmecsci.2023.108542"
 arxiv: "https://arxiv.org/abs/2209.06906"
 hal: "https://hal.science/hal-04130280"
 image: "GraphicalAbstract_Paper_2023_IJMS.png"
-layout: none
+layout: collection-record
 date: 2023-06-10
 collection: publications
 category: manuscripts

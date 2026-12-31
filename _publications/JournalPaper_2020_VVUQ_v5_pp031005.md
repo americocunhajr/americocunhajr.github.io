@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1115/1.4048749"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-02983497"
 image: "GraphicalAbstract_Paper_2020_JVVUQ.png"
-layout: none
+layout: collection-record
 date: 2020-09-01
 collection: publications
 category: manuscripts

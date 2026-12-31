@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01471297"
 image: "GraphicalAbstract_Conf_2016_CONEM2016.png"
-layout: none
+layout: collection-record
 date: 2016-08-25
 collection: publications
 category: conferences

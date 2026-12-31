@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/FraCTune"
 github: "https://github.com/americocunhajr/FraCTune"
 docs: 
 download: "https://github.com/americocunhajr/FracTune/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

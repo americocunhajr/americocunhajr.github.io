@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1063/5.0079904"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-03596781"
 image: "GraphicalAbstract_Paper_2022_CHAOS.png"
-layout: none
+layout: collection-record
 date: 2022-01-01
 collection: publications
 category: manuscripts

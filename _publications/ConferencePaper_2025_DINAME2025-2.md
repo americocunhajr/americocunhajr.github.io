@@ -11,7 +11,7 @@ pdf:
 arxiv: 
 hal: "https://hal.science/hal-05069741v1"
 image: "GraphicalAbstract_Conf_2025_DINAME2025-2.png"
-layout: none
+layout: collection-record
 date: 2025-03-01
 collection: publications
 category: conferences

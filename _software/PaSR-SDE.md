@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/PaSR-SDE"
 github: "https://github.com/americocunhajr/PaSR-SDE"
 docs: 
 download: "https://github.com/americocunhajr/PaSR-SDE/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1016/j.simpa.2021.100206"
 arxiv: 
 hal: 
 image: "GraphicalAbstract_Paper_2022_SIMPAC1.png"
-layout: none
+layout: collection-record
 date: 2022-02-01
 collection: publications
 category: manuscripts

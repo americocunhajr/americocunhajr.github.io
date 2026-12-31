@@ -8,7 +8,7 @@ pdf: "https://doi.org/10.1115/DMD2019-3319"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-02277862"
 image: "GraphicalAbstract_Conf_2019_DMD2019.png"
-layout: none
+layout: collection-record
 date: 2019-04-15
 collection: publications
 category: conferences

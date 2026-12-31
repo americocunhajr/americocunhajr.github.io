@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1016/j.nxmate.2026.102206"
 arxiv: 
 hal: 
 image: "GraphicalAbstract_Paper_2026_NXMATE.png"
-layout: none
+layout: collection-record
 date: 2026-05-07
 collection: publications
 category: manuscripts

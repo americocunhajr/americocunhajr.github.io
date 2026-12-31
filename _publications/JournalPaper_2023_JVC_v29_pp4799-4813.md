@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1177/10775463221125038"
 arxiv: ""
 hal: "https://hal.archives-ouvertes.fr/hal-03794921"
 image: "GraphicalAbstract_Paper_2023_JVC.png"
-layout: none
+layout: collection-record
 date: 2023-10-01
 collection: publications
 category: manuscripts

@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/ELEVEN"
 github: "https://github.com/americocunhajr/ELEVEN"
 docs: 
 download: "https://github.com/americocunhajr/ELEVEN/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

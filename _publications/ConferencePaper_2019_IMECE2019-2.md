@@ -8,7 +8,7 @@ pdf: "https://doi.org/10.1115/IMECE2019-11872"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-02388513"
 image: "GraphicalAbstract_Conf_2019_IMECE2019-2.png"
-layout: none
+layout: collection-record
 date: 2019-11-10
 collection: publications
 category: conferences

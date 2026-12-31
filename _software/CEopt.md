@@ -7,6 +7,6 @@ website: "https://ceopt.org"
 github: "https://github.com/americocunhajr/CEopt"
 docs: 
 download: "https://github.com/americocunhajr/CEopt/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

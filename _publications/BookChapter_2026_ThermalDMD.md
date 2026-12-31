@@ -11,7 +11,7 @@ pdf: "https://hal.science/hal-05682194v1/file/Book-SciML-2026-Chap09-DMD-Thermal
 arxiv: 
 hal: "https://hal.science/hal-05682194"
 image: "GraphicalAbstract_BookChapter_2026_ThermalDMD.png"
-layout: none
+layout: collection-record
 date: 2026-11-01
 collection: publications
 category: bookchapters

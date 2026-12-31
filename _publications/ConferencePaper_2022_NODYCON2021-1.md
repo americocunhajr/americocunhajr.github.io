@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1007/978-3-030-81162-4_21"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-03130836v2"
 image: "GraphicalAbstract_Conf_2022_NODYCON2021-1.png"
-layout: none
+layout: collection-record
 date: 2022-01-01
 collection: publications
 category: conferences

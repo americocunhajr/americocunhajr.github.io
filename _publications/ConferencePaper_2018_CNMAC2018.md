@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01885508"
 image: "GraphicalAbstract_Conf_2018_CNMAC2018.png"
-layout: none
+layout: collection-record
 date: 2018-09-01
 collection: publications
 category: conferences

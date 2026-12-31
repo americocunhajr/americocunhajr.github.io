@@ -7,6 +7,6 @@ website: "https://stonehengesuite.org"
 github: "https://github.com/americocunhajr/STONEHENGE"
 docs: "https://github.com/americocunhajr/STONEHENGE/blob/master/UserManual-1.0.pdf"
 download: "https://github.com/americocunhajr/STONEHENGE/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

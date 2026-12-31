@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/HarvesterOpt"
 github: "https://github.com/americocunhajr/HarvesterOpt"
 docs: 
 download: "https://github.com/americocunhajr/HarvesterOpt/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

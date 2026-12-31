@@ -8,6 +8,6 @@ website: "https://americocunha.org/FederatedCSE/"
 github: "https://github.com/americocunhajr/FederatedCSE"
 docs: "https://americocunha.org/FederatedCSE/"
 download: "https://github.com/americocunhajr/FederatedCSE/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

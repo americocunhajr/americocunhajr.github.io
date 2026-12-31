@@ -10,7 +10,7 @@ pdf: "http://dx.doi.org/10.1007/978-3-319-63937-6_11"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01532863"
 image: "GraphicalAbstract_Conf_2018_CSNDD2016.png"
-layout: none
+layout: collection-record
 date: 2018-01-01
 collection: publications
 category: conferences

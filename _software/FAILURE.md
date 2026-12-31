@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/FAILURE"
 github: "https://github.com/americocunhajr/FAILURE"
 docs: 
 download: "https://github.com/americocunhajr/FAILURE/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

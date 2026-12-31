@@ -7,6 +7,6 @@ website: "https://github.com/americocunhajr/D-FENSE"
 github: "https://github.com/americocunhajr/D-FENSE"
 docs: 
 download: "https://github.com/americocunhajr/D-FENSE/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

@@ -11,7 +11,7 @@ pdf: "https://hal.science/hal-05682188v1/file/Book-SciML-2026-Chap02-AI-Discover
 arxiv: 
 hal: "https://hal.science/hal-05682188"
 image: "GraphicalAbstract_BookChapter_2026_AI-Discovery.png"
-layout: none
+layout: collection-record
 date: 2026-11-01
 collection: publications
 category: bookchapters

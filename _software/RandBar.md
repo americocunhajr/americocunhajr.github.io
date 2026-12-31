@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/RandBar"
 github: "https://github.com/americocunhajr/RandBar"
 docs: 
 download: "https://github.com/americocunhajr/RandBar/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

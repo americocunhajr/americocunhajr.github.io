@@ -1,0 +1,45 @@
+---
+layout: default
+author_profile: true
+---
+<div id="main" role="main">
+  {% include sidebar.html %}
+  <article class="page ac-record-page" itemscope itemtype="https://schema.org/CreativeWork">
+    <div class="page__inner-wrap">
+      <header>
+        {% case page.collection %}
+          {% when 'publications' %}<a class="ac-record-back" href="{{ '/publications/' | relative_url }}">All publications</a>
+          {% when 'software' %}<a class="ac-record-back" href="{{ '/software/' | relative_url }}">All software</a>
+          {% when 'NonlinearArt' %}<a class="ac-record-back" href="{{ '/NonlinearArt/' | relative_url }}">Nonlinear Art Gallery</a>
+        {% endcase %}
+        <h1 class="page__title" itemprop="headline">{{ page.title | escape }}</h1>
+      </header>
+      <section class="page__content ac-record-detail" itemprop="text">
+        {% case page.collection %}
+          {% when 'publications' %}
+            <div class="ac-record-card">
+              <div class="ac-record-copy">{% include editorial-publication.html record=page %}</div>
+              {% if page.image %}
+                {% assign image_path = page.image | prepend: '/publications/' | relative_url %}
+                <a class="ac-record-image" href="{{ image_path }}" target="_blank" rel="noopener" title="Open publication figure at full size"><img src="{{ image_path }}" alt="Publication figure for {{ page.title | escape }}"></a>
+              {% endif %}
+            </div>
+          {% when 'software' %}
+            <div class="ac-record-card">
+              {% if page.logo %}
+                {% if page.logo contains '://' %}{% assign image_path = page.logo %}{% else %}{% assign image_path = page.logo | prepend: '/software/' | relative_url %}{% endif %}
+                <a class="ac-record-image ac-software-logo" href="{{ image_path }}" target="_blank" rel="noopener" title="Open logo at full size"><img src="{{ image_path }}" alt="{{ page.title | escape }} logo"></a>
+              {% endif %}
+              <div class="ac-record-copy">{% include editorial-software.html record=page %}</div>
+            </div>
+          {% when 'NonlinearArt' %}
+            <div class="ac-art-card">
+              {% if page.description %}<p>{{ page.description | escape }}</p>{% endif %}
+              {% include editorial-art.html record=page %}
+            </div>
+        {% endcase %}
+        {{ content }}
+      </section>
+    </div>
+  </article>
+</div>

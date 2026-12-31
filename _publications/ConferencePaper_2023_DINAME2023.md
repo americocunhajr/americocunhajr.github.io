@@ -11,7 +11,7 @@ pdf:
 arxiv: 
 hal: "https://hal.science/hal-04019879"
 image: "GraphicalAbstract_Conf_2023_DINAME2023.png"
-layout: none
+layout: collection-record
 date: 2023-03-01
 collection: publications
 category: conferences

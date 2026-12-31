@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01487357"
 image: "GraphicalAbstract_Conf_2013_COBEM2013.png"
-layout: none
+layout: collection-record
 date: 2013-11-25
 collection: publications
 category: conferences

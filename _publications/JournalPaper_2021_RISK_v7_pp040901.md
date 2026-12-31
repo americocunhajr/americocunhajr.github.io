@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1115/1.4051162"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-03287896"
 image: "GraphicalAbstract_Paper_2021_RISK.png"
-layout: none
+layout: collection-record
 date: 2021-06-20
 collection: publications
 category: manuscripts

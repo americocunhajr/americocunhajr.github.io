@@ -7,6 +7,6 @@ website: "https://americocunha.org/BirthdayFractal/"
 github: "https://github.com/americocunhajr/BirthdayFractal"
 docs: "https://americocunhajr.github.io/BirthdayFractal/"
 download: "https://github.com/americocunhajr/BirthdayFractal/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

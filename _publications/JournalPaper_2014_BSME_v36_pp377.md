@@ -11,7 +11,7 @@ pdf: "http://dx.doi.org/10.1007/s40430-013-0080-4"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01438646"
 image: "GraphicalAbstract_Paper_2014_BSME.png"
-layout: none
+layout: collection-record
 date: 2014-04-10
 collection: publications
 category: manuscripts

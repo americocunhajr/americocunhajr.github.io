@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1007/s40430-026-06873-x"
 arxiv: "http://arxiv.org/abs/2610.33105"
 hal: "https://hal.science/hal-05777702"
 image: "GraphicalAbstract_Paper_2026_BSME_AI.png"
-layout: none
+layout: collection-record
 date: 2026-10-03
 collection: publications
 category: manuscripts

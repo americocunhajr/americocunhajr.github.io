@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-02975810v2"
 image: "GraphicalAbstract_Conf_2020_CBA2020-2.png"
-layout: none
+layout: collection-record
 date: 2020-10-01
 collection: publications
 category: conferences

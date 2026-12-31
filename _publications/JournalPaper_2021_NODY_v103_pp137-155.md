@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1007/s11071-020-06109-0"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01531845"
 image: "GraphicalAbstract_Paper_2021_NODY.png"
-layout: none
+layout: collection-record
 date: 2021-02-18
 collection: publications
 category: manuscripts

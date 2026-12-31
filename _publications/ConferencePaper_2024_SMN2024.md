@@ -8,7 +8,7 @@ pdf: "http://dx.doi.org/10.5281/zenodo.14773260"
 arxiv: 
 hal: 
 image: "GraphicalAbstract_Conf_2024_SMN2024.png"
-layout: none
+layout: collection-record
 date: 2024-11-28
 collection: publications
 category: conferences

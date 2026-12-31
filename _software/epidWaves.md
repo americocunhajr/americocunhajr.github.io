@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/epidWaves"
 github: "https://github.com/americocunhajr/epidWaves"
 docs: 
 download: "https://github.com/americocunhajr/epidWaves/zipball/master"
-layout: none
+layout: collection-record
 collection: software
 ---

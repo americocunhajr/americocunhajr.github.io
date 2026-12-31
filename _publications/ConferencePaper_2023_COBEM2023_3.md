@@ -11,7 +11,7 @@ pdf:
 arxiv: 
 hal: "https://hal.science/hal-04373368"
 image: "GraphicalAbstract_Conf_2023_COBEM2023_3.png"
-layout: none
+layout: collection-record
 date: 2023-12-01
 collection: publications
 category: conferences

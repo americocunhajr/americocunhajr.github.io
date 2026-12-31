@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/SoBioS"
 github: "https://github.com/americocunhajr/SoBioS"
 docs: 
 download: "https://github.com/americocunhajr/SoBioS/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

@@ -11,7 +11,7 @@ pdf: "https://hal.science/hal-05682181v1/file/Book-SciML-2026-Chap01-SciML.pdf"
 arxiv: 
 hal: "https://hal.science/hal-05682181"
 image: "GraphicalAbstract_BookChapter_2026_SciML.png"
-layout: none
+layout: collection-record
 date: 2026-11-01
 collection: publications
 category: bookchapters

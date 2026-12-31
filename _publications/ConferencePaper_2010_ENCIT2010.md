@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01491499"
 image: "GraphicalAbstract_Conf_2010_ENCIT2010.png"
-layout: none
+layout: collection-record
 date: 2010-11-01
 collection: publications
 category: conferences

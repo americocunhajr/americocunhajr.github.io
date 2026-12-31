@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01633206"
 image: "GraphicalAbstract_Conf_2017_CILAMCE2017.png"
-layout: none
+layout: collection-record
 date: 2017-11-10
 collection: publications
 category: conferences

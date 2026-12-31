@@ -1,0 +1,21 @@
+{% assign pub = include.record %}
+{% if pub.authors %}<span class="ac-record-authors">by {{ pub.authors | escape }}</span>{% endif %}
+<div class="ac-record-biblio">
+{% if pub.journal %}
+  <em>{{ pub.journal | escape }}</em>{% if pub.volume %}, Vol. {{ pub.volume }}{% endif %}{% if pub.number %}, No. {{ pub.number }}{% endif %}{% if pub.pages %}, pp. {{ pub.pages }}{% endif %}{% if pub.year %}, {{ pub.year }}{% endif %}
+{% elsif pub.event %}
+  <em>{{ pub.event | escape }}</em>{% if pub.year %}, {{ pub.year }}{% endif %}
+{% elsif pub.booktitle %}
+  <em>{{ pub.booktitle | escape }}</em><br>{% if pub.editor %}Editor: {{ pub.editor | escape }}<br>{% endif %}{% if pub.publisher %}{{ pub.publisher | escape }}{% if pub.year %}, {% endif %}{% endif %}{% if pub.year %}{{ pub.year }}{% endif %}
+{% endif %}
+</div>
+{% if pub.doi %}<a class="ac-record-doi" href="{{ pub.doi | escape }}" target="_blank" rel="noopener">{{ pub.doi | escape }}</a>{% endif %}
+<div class="ac-record-actions">
+{% if pub.pdf %}<a class="btn" href="{{ pub.pdf | escape }}" target="_blank" rel="noopener">PDF</a>{% endif %}
+{% if pub.arxiv %}<a class="btn" href="{{ pub.arxiv | escape }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
+{% if pub.engrxiv %}<a class="btn" href="{{ pub.engrxiv | escape }}" target="_blank" rel="noopener">engrXiv</a>{% endif %}
+{% if pub.medrxiv %}<a class="btn" href="{{ pub.medrxiv | escape }}" target="_blank" rel="noopener">medRxiv</a>{% endif %}
+{% if pub.hal %}<a class="btn" href="{{ pub.hal | escape }}" target="_blank" rel="noopener">HAL</a>{% endif %}
+{% if pub.news %}<a class="btn" href="{{ pub.news | escape }}" target="_blank" rel="noopener">News</a>{% endif %}
+{% if pub.video %}<a class="btn" href="{{ pub.video | escape }}" target="_blank" rel="noopener">Video</a>{% endif %}
+</div>

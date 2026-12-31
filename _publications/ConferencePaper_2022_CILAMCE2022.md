@@ -11,7 +11,7 @@ pdf:
 arxiv: 
 hal: "https://hal.science/hal-03944170"
 image: "GraphicalAbstract_Conf_2022_CILAMCE2022.png"
-layout: none
+layout: collection-record
 date: 2022-11-01
 collection: publications
 category: conferences

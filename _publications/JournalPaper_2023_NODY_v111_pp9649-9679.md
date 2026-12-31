@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1007/s11071-023-08327-8"
 arxiv: "https://arxiv.org/abs/2207.12111"
 hal: "https://hal.science/hal-03996024"
 image: "GraphicalAbstract_Paper_2023_NODY1.png"
-layout: none
+layout: collection-record
 date: 2023-02-25
 collection: publications
 category: manuscripts

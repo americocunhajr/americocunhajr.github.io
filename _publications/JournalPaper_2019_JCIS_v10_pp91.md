@@ -10,7 +10,7 @@ pdf: "http://epacis.net/jcis/PDF_JCIS/JCIS11-art.0163.pdf"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-02010225v2"
 image: "GraphicalAbstract_Paper_2019_JCIS1.png"
-layout: none
+layout: collection-record
 date: 2019-06-05
 collection: publications
 category: manuscripts

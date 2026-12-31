@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1007/s11012-019-00992-7"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-02105068"
 image: "GraphicalAbstract_Paper_2019_MECC.png"
-layout: none
+layout: collection-record
 date: 2019-05-14
 collection: publications
 category: manuscripts

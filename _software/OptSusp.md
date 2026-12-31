@@ -7,6 +7,6 @@ website: "https://github.com/americocunhajr/OptSusp"
 github: "https://github.com/americocunhajr/OptSusp"
 docs: "https://github.com/americocunhajr/OptSusp"
 download: "https://github.com/americocunhajr/OptSusp/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

@@ -11,7 +11,7 @@ pdf: "http://dx.doi.org/10.1051/matecconf/20141605004"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01473589"
 image: "GraphicalAbstract_Conf_2014_CSNDD2014.png"
-layout: none
+layout: collection-record
 date: 2014-07-10
 collection: publications
 category: conferences

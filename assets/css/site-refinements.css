@@ -1,0 +1,198 @@
+@media screen {
+/* Shared editorial rhythm. Loaded after the legacy and research styles. */
+:root{
+  --ac-heading:#f1f5f6;--ac-border:#40535f;--ac-control-border:#68878d;
+  --ac-space-1:.5rem;--ac-space-2:.75rem;--ac-space-3:1rem;
+  --ac-space-4:1.5rem;--ac-space-5:2rem;--ac-space-6:3rem;
+  --ac-body:1.0625rem;--ac-small:.875rem;--ac-caption:.8125rem;
+  --ac-h1:clamp(2.375rem,3.55vw,3.5rem);
+  --ac-h2:clamp(1.75rem,2.3vw,2.25rem);
+  --ac-h3:clamp(1.125rem,1.55vw,1.375rem);
+  --ac-leading:1.7;--ac-card:#17232d;--ac-frame:#101c25;
+}
+html:has(body.ac-site-standard),html:has(body.ac-site-research){font-size:100%!important;}
+body.ac-site-standard,body.ac-site-research{font-family:var(--ac-sans);color:var(--ac-text);}
+.ac-site-header,.ac-site-footer{font-family:var(--ac-sans);}
+.ac-site-header .ac-site-nav{font-size:.875rem;gap:1.15rem}
+.ac-site-header .ac-site-nav a{padding:6px 0 5px;border-bottom:2px solid transparent}
+.ac-site-header .ac-site-nav a.current{padding-bottom:5px}
+.ac-site-footer .ac-site-brand{font-size:.9375rem}
+.ac-site-footer .ac-site-profiles{font-size:.875rem}
+.ac-site-standard .page__title{display:flex;align-items:baseline;gap:.65rem;font-size:var(--ac-h1)!important;line-height:1.12!important;letter-spacing:-.034em;margin-bottom:var(--ac-space-4);padding-top:8px;padding-bottom:20px;}
+.ac-site-standard .page__title>span{min-width:0;overflow-wrap:anywhere;}
+.ac-heading-icon{flex:none;font-size:.55em;line-height:1;color:var(--ac-teal);font-weight:400;}
+.ac-heading-icon.fas{font-weight:900;}
+.ac-section-icon{font-size:.75em;color:var(--ac-teal);margin-right:.45em;vertical-align:.08em;}
+.ac-site-standard :is(.page__content,.archive){font-size:var(--ac-body);line-height:var(--ac-leading);}
+.ac-site-standard :is(.page__content,.archive) h2{font-size:var(--ac-h2);line-height:1.19;letter-spacing:-.027em;margin:var(--ac-space-5) 0 var(--ac-space-3);}
+.ac-site-standard :is(.page__content,.archive) h3{font-size:var(--ac-h3);line-height:1.32;letter-spacing:-.018em;}
+.ac-site-standard :is(.page__content,.archive) p{max-width:72ch;margin-bottom:1.05em;}
+.ac-site-standard :is(.page__content,.archive) a:not(.btn):hover{text-decoration:underline;text-underline-offset:.18em;}
+.ac-site-standard:is([data-ac-page="/"],[data-ac-page="/about/"],[data-ac-page="/leadership/"],[data-ac-page="/media/"]) .page__content>p:first-of-type{font-size:clamp(1.25rem,1.8vw,1.4375rem);line-height:1.52;max-width:69ch;}
+.ac-site-standard :is(.page__content,.archive) .btn,.ac-site-research .btn,.ac-record-actions .btn{
+  font-size:.875rem!important;line-height:1.4!important;min-height:40px;padding:9px 13px;border-radius:4px;
+}
+.ac-site-standard :is(.page__content,.archive) .btn{border-color:var(--ac-control-border)!important}
+.ac-site-standard :is(.page__content,.archive) .btn:focus-visible,.ac-site-research :is(a,button):focus-visible{outline:2px solid var(--ac-gold);outline-offset:3px;}
+/* Research retains its composition and display headline, with consistent reading sizes. */
+.ac-site-research .section-head{align-items:start;}
+.ac-site-research .section-head h2,.ac-site-research .guide-field .section-head h2{font-size:var(--ac-h2);line-height:1.16}
+.ac-site-research .line-content h3{font-size:clamp(1.25rem,1.8vw,1.5rem);line-height:1.25}
+.ac-site-research .line-content p:not(.question),.ac-site-research .app-card p,.ac-site-research .bridge p,.ac-site-research .more p{font-size:var(--ac-body);line-height:1.65;color:var(--ac-text)}
+.ac-site-research .guide-card p{font-size:.9375rem;line-height:1.55;color:var(--ac-text)}
+.ac-site-research .guide-card h3,.ac-site-research .app-card h3{font-size:1.25rem;line-height:1.3}
+.ac-site-research .pub-item .pub-meta,.ac-site-research .pub-item .pub-link,.ac-site-research .local-nav a,.ac-site-research .inline-links a{font-size:var(--ac-small)}
+.ac-site-research .article-head h1{font-size:var(--ac-h1);line-height:1.13;}
+.ac-site-research .article-head .intro{font-size:clamp(1.1875rem,1.75vw,1.4375rem);line-height:1.5;max-width:69ch;}
+.ac-site-research .article-text h2{font-size:var(--ac-h2);line-height:1.2}
+.ac-site-research .article-text p{font-size:var(--ac-body);line-height:var(--ac-leading);color:var(--ac-text)}
+.ac-site-research .article-side a{font-size:var(--ac-small)}
+.ac-site-research .article-side h2{font-size:1rem;}
+.ac-site-research :is(.line-figure,.big-figure,.waterbomb-banner) figcaption{font-size:var(--ac-caption);line-height:1.5}
+.ac-site-research .research-figure-action{font-size:var(--ac-caption);min-height:36px}
+.ac-site-research .keywords,.ac-site-research .author-note{font-size:var(--ac-caption)!important}
+.ac-site-research :is(.research-line,.app-card,.guide-card,.big-figure){border-color:var(--ac-border)}
+.ac-site-research .line-figure{padding:12px}
+.ac-site-research .research-line{gap:24px}
+.ac-site-research .section{padding:var(--ac-space-6) 0;}
+.ac-site-research .guide-field{margin-top:var(--ac-space-5)}
+/* Collection lists: real articles rather than layout tables; source content unchanged. */
+.ac-catalog{display:grid;gap:12px;min-width:0;}
+.ac-site-standard[data-ac-page="/publications/"] .page__content .ac-catalog .ac-year{font:700 var(--ac-h2)/1.15 var(--ac-serif)!important;color:var(--ac-gold)!important;margin:20px 0 2px!important;padding:0 0 12px!important;border:0!important;border-bottom:1px solid var(--ac-border)!important;}
+.ac-site-standard[data-ac-page="/publications/"] .page__content .ac-catalog .ac-year:first-child{margin-top:4px!important}
+.ac-record-card,.ac-art-card{min-width:0;background:var(--ac-card);border:1px solid var(--ac-border);border-radius:5px;}
+.ac-record-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(112px,172px);align-items:center;gap:20px;padding:19px 20px;}
+.ac-record-card:not(:has(.ac-record-image)){grid-template-columns:minmax(0,1fr)}
+.ac-record-copy{min-width:0;overflow-wrap:anywhere}
+.ac-site-standard .page__content .ac-record-title{font:650 1.125rem/1.37 var(--ac-sans)!important;color:var(--ac-ink)!important;margin:0 0 .5rem!important;padding:0;border:0;letter-spacing:-.013em;}
+.ac-site-standard .page__content .ac-record-title a{color:var(--ac-ink)!important;text-decoration:none}
+.ac-site-standard .page__content .ac-record-title a:hover{color:var(--ac-teal)!important}
+.ac-record-authors,.ac-record-biblio,.ac-record-doi{font-size:var(--ac-small);line-height:1.55;color:var(--ac-text)!important;display:block;margin:0 0 4px;}
+.ac-record-doi{font-size:var(--ac-caption);overflow-wrap:anywhere;}
+.ac-record-biblio{color:var(--ac-muted)!important}
+.ac-record-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:10px;}
+.ac-site-standard .page__content .ac-record-actions .btn{margin:0;min-height:36px;padding:6px 10px;}
+.ac-record-image{min-width:0;display:grid;place-items:center;text-decoration:none!important;background:var(--ac-frame);border:1px solid var(--ac-border);padding:6px;border-radius:3px;}
+.ac-record-image img{width:100%;max-height:132px;object-fit:contain;display:block;border-radius:2px;margin:0!important}
+.ac-record-image:hover{border-color:var(--ac-teal)}
+.ac-software-card{grid-template-columns:minmax(98px,140px) minmax(0,1fr)}
+.ac-software-card .ac-record-image{min-height:104px;order:-1;padding:12px;background:var(--ac-frame)}
+.ac-software-card .ac-record-image img{max-height:100px;width:100%;object-fit:contain;}
+.ac-software-card .ac-record-description{font-size:1rem;line-height:1.6;margin:0!important;max-width:none;}
+.ac-software-card .ac-record-actions .btn i{margin-right:5px}
+.ac-art-card{padding:22px;display:grid;gap:16px;}
+.ac-art-header{display:grid;gap:6px}
+.ac-site-standard .page__content .ac-art-title{font:700 1.625rem/1.2 var(--ac-serif)!important;letter-spacing:-.02em;margin:0!important;padding:0;border:0;}
+.ac-site-standard .page__content .ac-art-title a{color:var(--ac-ink)!important;text-decoration:none}
+.ac-art-header p{margin:0!important;max-width:72ch;}
+.ac-art-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ac-art-grid:has(>a:only-child){grid-template-columns:1fr}
+.ac-art-grid:has(>a:nth-child(2):last-child),.ac-art-grid:has(>a:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+.ac-art-grid .ac-record-image{padding:5px;min-height:120px;aspect-ratio:1.18}
+.ac-art-grid .ac-record-image img{max-height:none;height:100%;min-height:0;}
+.ac-art-grid:has(>a:only-child) .ac-record-image{max-width:100%;aspect-ratio:2;max-height:420px}
+.ac-art-reference{font-size:var(--ac-small);line-height:1.6;color:var(--ac-muted);border-top:1px solid var(--ac-border);padding-top:12px;margin:0!important;max-width:none!important;}
+/* Quotations keep their exact text and flags; attribution is distinct. */
+.ac-site-standard[data-ac-page="/quotes/"] .page__content .ac-quote{
+  max-width:76ch;box-sizing:border-box;background:var(--ac-panel);border:1px solid var(--ac-border);border-left:3px solid var(--ac-teal);border-radius:3px;margin:0 0 14px;padding:21px 24px;font-style:normal;
+}
+.ac-site-standard[data-ac-page="/quotes/"] .page__content .ac-quote p{font:400 clamp(1.125rem,1.6vw,1.3125rem)/1.58 var(--ac-serif);margin:0!important;color:var(--ac-ink)!important;max-width:none;}
+.ac-quote footer{font:500 var(--ac-small)/1.5 var(--ac-sans);color:var(--ac-muted);margin-top:11px;}
+/* Media and general links stay text-first rather than an unnecessarily dense grid. */
+.ac-site-standard[data-ac-page="/media/"] .page__content h3{color:var(--ac-ink)!important;font-size:1.125rem;line-height:1.35;margin-top:24px}
+.ac-site-standard[data-ac-page="/media/"] .page__content ul.social-icons a{font-size:1rem;line-height:1.55;padding:14px 16px;border:1px solid var(--ac-border);border-radius:3px;}
+.ac-site-standard[data-ac-page="/media/"] .page__content ul.social-icons{display:grid;gap:7px}
+.ac-site-standard[data-ac-page="/media/"] .page__content ul.social-icons li{border:0;}
+/* Detail pages are derived from collection metadata, not new scientific content. */
+.ac-record-detail{display:grid;gap:20px;}
+.ac-record-detail .ac-record-card{grid-template-columns:minmax(0,1fr);padding:22px;}
+.ac-record-detail .ac-record-image{max-width:840px;margin-top:4px}
+.ac-record-detail .ac-record-image img{max-height:520px;width:auto;max-width:100%}
+.ac-record-detail .ac-record-authors{font-size:1.0625rem;}
+.ac-record-detail :is(.ac-record-biblio,.ac-record-doi){font-size:1rem}
+.ac-record-detail .ac-record-image.ac-software-logo{max-width:220px;min-height:115px;}
+.ac-record-detail .ac-record-image.ac-software-logo img{max-height:160px;}
+.ac-site-standard .ac-record-page .page__title{font-size:clamp(1.875rem,3.05vw,2.875rem)!important;line-height:1.18!important;overflow-wrap:anywhere}
+.ac-record-back{display:inline-block;margin:0 0 14px;font:600 var(--ac-small)/1.5 var(--ac-sans);color:var(--ac-teal)!important;text-decoration:none}
+.ac-record-detail .ac-art-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ac-record-detail .ac-art-grid:has(>a:only-child){grid-template-columns:1fr}
+.ac-record-detail .ac-art-reference{font-size:1rem;}
+.ac-site-standard .archive .archive__item{border-color:var(--ac-border)!important;border-radius:4px}
+.ac-site-standard .archive .archive__item h2{line-height:1.4;}
+/* Responsive chrome: preserve every navigation label and fixed brand/profile rail. */
+@media(max-width:1023px){
+  .ac-site-header .ac-site-nav{font-size:.8125rem;gap:0 14px;}
+  .ac-site-standard .page__inner-wrap,.ac-site-standard #main>.archive{padding-top:19px;}
+  .ac-site-standard :is(.page__content,.archive) .btn,.ac-site-standard .page__content .ac-record-actions .btn,.ac-site-research .btn{min-height:44px;}
+  .ac-site-research .section{padding:36px 0}
+  .ac-record-card{gap:14px;padding:15px;}
+}
+@media(max-width:760px){
+  :root{--ac-body:1rem;--ac-h1:clamp(1.8rem,6.1vw,2.375rem);--ac-h2:clamp(1.5rem,5.5vw,1.875rem);--ac-h3:1.1875rem;--ac-leading:1.67;}
+  .ac-site-header .ac-site-inner{padding:10px 0 7px;gap:2px;}
+  .ac-site-header .ac-site-brand{font-size:1.2rem;}
+  .ac-site-header .ac-site-nav{font-size:.75rem;gap:0 11px;}
+  .ac-site-header .ac-site-nav a{min-height:33px;padding:5px 0 4px}
+  .ac-site-header .ac-site-nav a.current{padding-bottom:4px}
+  .ac-site-standard .page__title{padding-top:3px;padding-bottom:15px;margin-bottom:20px;gap:.5rem}
+  .ac-site-standard .page__content>hr:first-child{margin:-20px 0 20px;}
+  .ac-site-standard:is([data-ac-page="/"],[data-ac-page="/about/"],[data-ac-page="/leadership/"],[data-ac-page="/media/"]) .page__content>p:first-of-type{font-size:1.125rem;line-height:1.58;}
+  .ac-site-research .hero-copy{padding:20px 16px;}
+  .ac-site-research .hero h1{font-size:clamp(1.75rem,7.4vw,2.55rem);line-height:1.08;margin:12px 0}
+  .ac-site-research .hero .lead{font-size:1rem;line-height:1.6;}
+  .ac-site-research .hero .actions{margin-top:15px}
+  .ac-site-research .article-head h1{font-size:var(--ac-h1)}
+  .ac-site-research .article-head .intro{font-size:1.125rem}
+  .ac-site-research .section-head{gap:14px}
+  .ac-site-research .line-content p:not(.question),.ac-site-research .app-card p{font-size:1rem;}
+  .ac-site-research .research-line{padding:16px;gap:15px}
+  .ac-site-research .guide-field{padding:17px 12px;}
+  .ac-site-research .article-top{gap:10px;margin-bottom:18px}
+  .ac-site-research .article-head{margin:19px auto 24px}
+  .ac-record-card{grid-template-columns:minmax(0,1fr);gap:12px;padding:13px;}
+  .ac-site-standard .page__content .ac-record-title{font-size:1.0625rem!important;line-height:1.37!important;}
+  .ac-record-card .ac-record-image{max-width:100%;justify-self:start;min-width:0;width:min(100%,212px)}
+  .ac-record-card .ac-record-image img{max-height:125px;}
+  .ac-record-card.ac-software-card{grid-template-columns:minmax(0,1fr);}
+  .ac-software-card .ac-record-image{width:112px;min-height:74px;padding:8px;}
+  .ac-software-card .ac-record-image img{max-height:70px}
+  .ac-record-card.ac-software-card .ac-record-description{font-size:.9375rem;}
+  .ac-art-card{padding:13px;gap:12px;}
+  .ac-art-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .ac-art-grid .ac-record-image{min-height:0;aspect-ratio:1.12;}
+  .ac-art-grid:has(>a:only-child) .ac-record-image{aspect-ratio:1.15;max-height:360px;}
+  .ac-site-standard .page__content .ac-art-title{font-size:1.375rem!important;}
+  .ac-site-standard[data-ac-page="/quotes/"] .page__content .ac-quote{padding:15px 13px;}
+  .ac-site-standard[data-ac-page="/quotes/"] .page__content .ac-quote p{font-size:1.0625rem;}
+  .ac-site-standard[data-ac-page="/media/"] .page__content ul.social-icons a{padding:12px 10px;font-size:.9375rem}
+  .ac-record-detail .ac-record-card{padding:13px}
+  .ac-record-detail .ac-record-card .ac-record-image{width:100%;justify-self:stretch}
+  .ac-record-detail .ac-record-image img{max-height:340px;}
+  .ac-record-detail .ac-record-image.ac-software-logo{max-width:140px;}
+  .ac-record-detail .ac-record-image.ac-software-logo img{max-height:100px;}
+  .ac-site-standard .ac-record-page .page__title{font-size:clamp(1.625rem,5.8vw,2rem)!important}
+}
+@media(max-width:600px){
+  /* The banner is shown directly after the title on phones. No image cropping. */
+  .ac-site-research .hero{display:grid;grid-template-columns:minmax(0,1fr);gap:0;}
+  .ac-site-research .hero-copy{display:contents;}
+  .ac-site-research .hero .eyebrow{grid-row:1;padding:17px 15px 0}
+  .ac-site-research .hero h1{grid-row:2;margin:11px 15px 17px}
+  .ac-site-research .hero .waterbomb-banner{grid-row:3;min-height:0;height:auto;border-block:1px solid var(--ac-border);margin:0;}
+  .ac-site-research .hero .waterbomb-banner figcaption{font-size:.75rem;padding:7px 10px}
+  .ac-site-research .hero .lead{grid-row:4;margin:17px 15px 0}
+  .ac-site-research .hero .actions{grid-row:5;margin:14px 15px 18px;gap:8px}
+  .ac-site-research .hero .actions .btn{min-height:44px}
+}
+@media(max-width:360px){
+  .ac-site-header .ac-site-nav{gap:0 9px;font-size:.72rem}
+  .ac-site-header .ac-site-nav a{min-height:32px}
+  .ac-art-grid,.ac-record-detail .ac-art-grid{grid-template-columns:1fr;}
+  .ac-art-grid .ac-record-image{aspect-ratio:1.55;}
+}
+}
+@media print{
+  .ac-record-card,.ac-art-card,.ac-site-standard[data-ac-page="/quotes/"] .page__content .ac-quote{background:white!important;color:#17232d!important;break-inside:avoid;border-color:#aabdc8!important;}
+  .ac-record-card :is(.ac-record-title,.ac-record-authors,.ac-record-biblio,.ac-record-doi),.ac-art-card :is(p,h2),.ac-site-standard[data-ac-page="/quotes/"] .page__content .ac-quote p,.ac-quote footer{color:#17232d!important;}
+  .ac-record-image{background:#fff;border-color:#aabdc8;}
+}

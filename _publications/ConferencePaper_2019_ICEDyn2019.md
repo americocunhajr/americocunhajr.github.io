@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-02054683"
 image: "GraphicalAbstract_Conf_2019_ICEDyn2019.png"
-layout: none
+layout: collection-record
 date: 2019-07-05
 collection: publications
 category: conferences

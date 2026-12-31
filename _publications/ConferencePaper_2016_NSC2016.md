@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01471296"
 image: "GraphicalAbstract_Conf_2016_NSC2016.png"
-layout: none
+layout: collection-record
 date: 2016-10-05
 collection: publications
 category: conferences

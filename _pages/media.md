@@ -1,6 +1,7 @@
 ---
 layout: single
-title: "🎞️ Media"
+title: "Media"
+title_icon: "fas fa-newspaper"
 permalink: /media/
 collection: media
 entries_layout: list

@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1016/j.idm.2024.01.007"
 arxiv: "https://arxiv.org/abs/xxx"
 hal: "https://hal.archives-ouvertes.fr/hal-xxx"
 image: "GraphicalAbstract_Paper_2024_IDM.png"
-layout: none
+layout: collection-record
 date: 2024-06-01
 collection: publications
 category: manuscripts

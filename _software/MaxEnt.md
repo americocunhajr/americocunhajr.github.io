@@ -7,6 +7,6 @@ website: "https://maxentcode.org"
 github: "https://github.com/americocunhajr/MaxEnt"
 docs: 
 download: "https://github.com/americocunhajr/MaxEnt/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

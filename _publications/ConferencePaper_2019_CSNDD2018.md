@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1007/978-981-13-9463-8_3"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-02016764v2"
 image: "GraphicalAbstract_Conf_2019_CSNDD2018.png"
-layout: none
+layout: collection-record
 date: 2019-12-01
 collection: publications
 category: bookchapters

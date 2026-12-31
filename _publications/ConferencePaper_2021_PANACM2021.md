@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-03425932"
 image: "GraphicalAbstract_Conf_2021_PANACM2021.png"
-layout: none
+layout: collection-record
 date: 2021-11-01
 collection: publications
 category: conferences

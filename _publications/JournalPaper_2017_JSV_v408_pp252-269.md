@@ -11,7 +11,7 @@ arxiv:
 hal: "https://hal.archives-ouvertes.fr/hal-01561543"
 video: "https://www.youtube.com/playlist?list=PLjNDdMKtfqVkR7VR8uoWoVrWzQQnpnXDI"
 image: "GraphicalAbstract_Paper_2017_JSV.png"
-layout: none
+layout: collection-record
 date: 2017-07-12
 collection: publications
 category: manuscripts

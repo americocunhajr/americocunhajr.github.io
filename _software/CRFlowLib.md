@@ -7,6 +7,6 @@ website: https://americocunhajr.github.io/CRFlowLib
 github: "https://github.com/americocunhajr/CRFlowLib"
 docs: 
 download: "https://github.com/americocunhajr/CRFlowLib/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal-upec-upem.archives-ouvertes.fr/hal-01023518"
 image: "GraphicalAbstract_Conf_2014_ENOC2014.png"
-layout: none
+layout: collection-record
 date: 2014-07-07
 collection: publications
 category: conferences

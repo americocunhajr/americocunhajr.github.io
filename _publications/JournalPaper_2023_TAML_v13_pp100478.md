@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1016/j.taml.2023.100478"
 arxiv: 
 hal: "https://hal.science/hal-04275551"
 image: "GraphicalAbstract_Paper_2023_TAML.png"
-layout: none
+layout: collection-record
 date: 2023-11-07
 collection: publications
 category: manuscripts

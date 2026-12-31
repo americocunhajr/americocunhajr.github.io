@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1073/pnas.2508989123"
 medrxiv: "https://www.medrxiv.org/content/10.1101/2025.05.12.25327419v1" 
 hal: 
 image: "GraphicalAbstract_Paper_2026_PNAS.png"
-layout: none
+layout: collection-record
 date: 2026-02-12
 collection: publications
 category: manuscripts

@@ -7,6 +7,6 @@ website: "https://sindycode.org"
 github: "https://github.com/americocunhajr/mSINDy"
 docs: 
 download: "https://github.com/americocunhajr/mSINDy/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

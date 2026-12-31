@@ -11,7 +11,7 @@ pdf: "https://hal.science/hal-05682159v1/file/Book-SciML-2026-Chap07-DMD.pdf"
 arxiv: 
 hal: "https://hal.science/hal-05682159"
 image: "GraphicalAbstract_BookChapter_2026_DMD.png"
-layout: none
+layout: collection-record
 date: 2026-11-01
 collection: publications
 category: bookchapters

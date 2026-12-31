@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/ElectroM"
 github: "https://github.com/americocunhajr/ElectroM"
 docs: 
 download: "https://github.com/americocunhajr/ElectroM/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

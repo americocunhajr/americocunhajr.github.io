@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1063/5.0005204"
 arxiv: "https://arxiv.org/abs/2004.06220"
 hal: "https://hal.archives-ouvertes.fr/hal-02541535"
 image: "GraphicalAbstract_Paper_2020_CHAOS.png"
-layout: none
+layout: collection-record
 date: 2020-05-04
 collection: publications
 category: manuscripts

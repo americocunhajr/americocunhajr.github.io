@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/ARBO"
 github: "https://github.com/americocunhajr/ARBO"
 docs: 
 download: "https://github.com/americocunhajr/ARBO/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

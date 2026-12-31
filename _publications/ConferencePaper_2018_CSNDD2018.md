@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1051/matecconf/201824101001"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01730110v3"
 image: "GraphicalAbstract_Conf_2018_CSNDD2018.png"
-layout: none
+layout: collection-record
 date: 2018-05-01
 collection: publications
 category: conferences

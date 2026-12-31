@@ -11,7 +11,7 @@ pdf: ""
 arxiv: 
 hal: ""
 image: "GraphicalAbstract_Conf_2026_Uncertainties2026.png"
-layout: none
+layout: collection-record
 date: 2026-07-27
 collection: publications
 category: conferences

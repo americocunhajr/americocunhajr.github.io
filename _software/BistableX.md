@@ -7,6 +7,6 @@ website: "https://github.com/americocunhajr/BistableX"
 github: "https://github.com/americocunhajr/BistableX"
 docs: "https://github.com/americocunhajr/BistableX"
 download: "https://github.com/americocunhajr/BistableX/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

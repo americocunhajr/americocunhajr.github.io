@@ -7,7 +7,7 @@ website: "https://americocunhajr.github.io/GaussMap"
 github: "https://github.com/americocunhajr/GaussMap"
 docs: 
 download: "https://github.com/americocunhajr/GaussMap/zipball/master"
-layout: none
+layout: collection-record
 collection: software
 ---
 

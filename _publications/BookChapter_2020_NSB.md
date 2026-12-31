@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1007/978-3-030-51862-2_6"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-02967410"
 image: "GraphicalAbstract_BookChapter_2020_NSB.png"
-layout: none
+layout: collection-record
 date: 2020-10-04
 collection: publications
 category: bookchapters

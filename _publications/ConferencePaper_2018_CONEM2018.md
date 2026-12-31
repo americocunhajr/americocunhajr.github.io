@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01811701"
 image: "GraphicalAbstract_Conf_2018_CONEM2018.png"
-layout: none
+layout: collection-record
 date: 2018-08-01
 collection: publications
 category: conferences

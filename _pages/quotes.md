@@ -1,134 +1,219 @@
 ---
 layout: single
-title: "💭 Quotes"
+title: "Quotes"
+title_icon: "fas fa-quote-left"
 permalink: /quotes/
 author_profile: true
 ---
 
 ---
 
-🇧🇷 "Longa é a arte, tão breve a vida." <br />
-— Antônio Carlos Jobim (1927 – 1994)
+<blockquote class="ac-quote">
+<p>🇧🇷 “Longa é a arte, tão breve a vida.”</p>
+<footer>— Antônio Carlos Jobim (1927 – 1994)</footer>
+</blockquote>
 
-🇺🇸 "What gets us into trouble is not what we don’t know. It’s what we know for sure that just ain’t so." <br />
-— Mark Twain (1835 – 1910)
+<blockquote class="ac-quote">
+<p>🇺🇸 “What gets us into trouble is not what we don’t know. It’s what we know for sure that just ain’t so.”</p>
+<footer>— Mark Twain (1835 – 1910)</footer>
+</blockquote>
 
-🇵🇹 "Mudam-se os tempos, mudam-se as vontades." <br />
-— Luís Vaz de Camões (1524 - 1580)
+<blockquote class="ac-quote">
+<p>🇵🇹 “Mudam-se os tempos, mudam-se as vontades.”</p>
+<footer>— Luís Vaz de Camões (1524 - 1580)</footer>
+</blockquote>
 
-🇪🇸 "La inteligencia sin ambición es como un pájaro sin sus alas." <br />
-— Salvador Dalí (1904 – 1989)
+<blockquote class="ac-quote">
+<p>🇪🇸 “La inteligencia sin ambición es como un pájaro sin sus alas.”</p>
+<footer>— Salvador Dalí (1904 – 1989)</footer>
+</blockquote>
  
-🇫🇷 "Du sublime au ridicule il n'y a qu'un pas." <br />
-— Napoléon (1769 - 1821)
+<blockquote class="ac-quote">
+<p>🇫🇷 “Du sublime au ridicule il n’y a qu’un pas.”</p>
+<footer>— Napoléon (1769 - 1821)</footer>
+</blockquote>
  
-🇦🇷 "Cuando nuestras ideas chocan con la realidad, lo que tiene que ser revisado son las ideas." <br />
-— Jorge Luis Borges (1899 - 1986)
+<blockquote class="ac-quote">
+<p>🇦🇷 “Cuando nuestras ideas chocan con la realidad, lo que tiene que ser revisado son las ideas.”</p>
+<footer>— Jorge Luis Borges (1899 - 1986)</footer>
+</blockquote>
 
-🇩🇪 "The important thing is not to stop questioning. Curiosity has its own reason for existing." <br />
-— Albert Einstein (1879 - 1955)
+<blockquote class="ac-quote">
+<p>🇩🇪 “The important thing is not to stop questioning. Curiosity has its own reason for existing.”</p>
+<footer>— Albert Einstein (1879 - 1955)</footer>
+</blockquote>
 
-🇳🇱 "Everyone should sweep before his own door." <br />
-— Dutch proverb
+<blockquote class="ac-quote">
+<p>🇳🇱 “Everyone should sweep before his own door.”</p>
+<footer>— Dutch proverb</footer>
+</blockquote>
 
-🇬🇷 "Doubt is the principle of wisdom." <br />
-— Aristotle (384BC - 322BC)
+<blockquote class="ac-quote">
+<p>🇬🇷 “Doubt is the principle of wisdom.”</p>
+<footer>— Aristotle (384BC - 322BC)</footer>
+</blockquote>
 
-🇹🇷 "We're not stupid! We're just poor! And we have a right to insist on this distinction." <br />
-— Orhan Pamuk (1952 - )
+<blockquote class="ac-quote">
+<p>🇹🇷 “We’re not stupid! We’re just poor! And we have a right to insist on this distinction.”</p>
+<footer>— Orhan Pamuk (1952 - )</footer>
+</blockquote>
 
-🏴󠁧󠁢󠁥󠁮󠁧󠁿 "Too little liberty brings stagnation, and too much brings chaos." <br />
-— Bertrand Russell (1872 – 1970)
+<blockquote class="ac-quote">
+<p>🏴󠁧󠁢󠁥󠁮󠁧󠁿 “Too little liberty brings stagnation, and too much brings chaos.”</p>
+<footer>— Bertrand Russell (1872 – 1970)</footer>
+</blockquote>
 
-🇵🇱 "Inspiration is not the exclusive privilege of poets or artists." <br />
-— Wisława Szymborska (1923 - 2012)
+<blockquote class="ac-quote">
+<p>🇵🇱 “Inspiration is not the exclusive privilege of poets or artists.”</p>
+<footer>— Wisława Szymborska (1923 - 2012)</footer>
+</blockquote>
 
-🇨🇿 "Nothing is stranger to man than his own image." <br />
-— Karel Čapek (1890 - 1938)
+<blockquote class="ac-quote">
+<p>🇨🇿 “Nothing is stranger to man than his own image.”</p>
+<footer>— Karel Čapek (1890 - 1938)</footer>
+</blockquote>
 
-🇧🇪 "Les plus grandes aventures sont intérieures." <br />
-— Hergé (1907 - 1983)
+<blockquote class="ac-quote">
+<p>🇧🇪 “Les plus grandes aventures sont intérieures.”</p>
+<footer>— Hergé (1907 - 1983)</footer>
+</blockquote>
 
-🇮🇹 "Poca favilla gran fiamma seconds." <br />
-— Dante Alighieri (1265 – 1321)
+<blockquote class="ac-quote">
+<p>🇮🇹 “Poca favilla gran fiamma seconds.”</p>
+<footer>— Dante Alighieri (1265 – 1321)</footer>
+</blockquote>
 
-🇻🇦 "Pax et in terra fraternæ caritati." <br />
-— Hymnus Pontificius
+<blockquote class="ac-quote">
+<p>🇻🇦 “Pax et in terra fraternæ caritati.”</p>
+<footer>— Hymnus Pontificius</footer>
+</blockquote>
 
-🇩🇰 "Death walks faster than the wind and never returns what he has taken." <br />
-— Hans Christian Andersen (1805 - 1875)
+<blockquote class="ac-quote">
+<p>🇩🇰 “Death walks faster than the wind and never returns what he has taken.”</p>
+<footer>— Hans Christian Andersen (1805 - 1875)</footer>
+</blockquote>
 
-🇸🇪 "Nothing on earth can make up for the loss of one who has loved you." <br />
-— Selma Lagerlöf (1858 - 1940)
+<blockquote class="ac-quote">
+<p>🇸🇪 “Nothing on earth can make up for the loss of one who has loved you.”</p>
+<footer>— Selma Lagerlöf (1858 - 1940)</footer>
+</blockquote>
 
-🇲🇦 "A narrow space looks wide to the narrow minded." <br />
-— Moroccan proverb
+<blockquote class="ac-quote">
+<p>🇲🇦 “A narrow space looks wide to the narrow minded.”</p>
+<footer>— Moroccan proverb</footer>
+</blockquote>
 
-🇲🇨 "Grands et petits les ont toujours respectées." <br />
-— Hymne Monégasque
+<blockquote class="ac-quote">
+<p>🇲🇨 “Grands et petits les ont toujours respectées.”</p>
+<footer>— Hymne Monégasque</footer>
+</blockquote>
 
-🇦🇹 "Happiness happens by chance, and is not a law or the logical consequences of actions." <br />
-— Elfriede Jelinek (1946 -)
+<blockquote class="ac-quote">
+<p>🇦🇹 “Happiness happens by chance, and is not a law or the logical consequences of actions.”</p>
+<footer>— Elfriede Jelinek (1946 -)</footer>
+</blockquote>
 
-🇨🇱 "Un gran poder conlleva una gran responsabilidad." <br />
-— Pablo Neruda (1904 - 1973)
+<blockquote class="ac-quote">
+<p>🇨🇱 “Un gran poder conlleva una gran responsabilidad.”</p>
+<footer>— Pablo Neruda (1904 - 1973)</footer>
+</blockquote>
 
-🇸🇮 "Don't add fuel to the fire." <br />
-— Slovenian proverb
+<blockquote class="ac-quote">
+<p>🇸🇮 “Don’t add fuel to the fire.”</p>
+<footer>— Slovenian proverb</footer>
+</blockquote>
 
-🇭🇷 "Prejudice is a form of untruthfulness, and untruthfulness is an insidious form of injustice." <br />
-— Miroslav Volf (1956 -)
+<blockquote class="ac-quote">
+<p>🇭🇷 “Prejudice is a form of untruthfulness, and untruthfulness is an insidious form of injustice.”</p>
+<footer>— Miroslav Volf (1956 -)</footer>
+</blockquote>
 
-🇳🇿 "A house full of people is a house full of different points of view." <br />
-— New Zealand proverb
+<blockquote class="ac-quote">
+<p>🇳🇿 “A house full of people is a house full of different points of view.”</p>
+<footer>— New Zealand proverb</footer>
+</blockquote>
 
-🇯🇵 "A masterpiece of a game can be ruined by insensitivity to the feelings of an adversary." <br />
-— Yasunari Kawabata (1899 - 1972)
+<blockquote class="ac-quote">
+<p>🇯🇵 “A masterpiece of a game can be ruined by insensitivity to the feelings of an adversary.”</p>
+<footer>— Yasunari Kawabata (1899 - 1972)</footer>
+</blockquote>
 
-🇰🇷 "Even if you know the way, ask one more time." <br />
-— Korean proverb
+<blockquote class="ac-quote">
+<p>🇰🇷 “Even if you know the way, ask one more time.”</p>
+<footer>— Korean proverb</footer>
+</blockquote>
 
-🇵🇾 "Atreverse es una virtud que pocos poseen." <br />
-— Manuel Ortiz Guerrero (1897 - 1933)
+<blockquote class="ac-quote">
+<p>🇵🇾 “Atreverse es una virtud que pocos poseen.”</p>
+<footer>— Manuel Ortiz Guerrero (1897 - 1933)</footer>
+</blockquote>
 
-🇧🇬 "If you don't help yourself, even God cannot help you." <br />
-— Bulgarian proverb
+<blockquote class="ac-quote">
+<p>🇧🇬 “If you don’t help yourself, even God cannot help you.”</p>
+<footer>— Bulgarian proverb</footer>
+</blockquote>
 
-🇵🇦 "El árbol más frondoso no siempre tiene la fruta más jugosa." <br />
-— Proverbio panameño
+<blockquote class="ac-quote">
+<p>🇵🇦 “El árbol más frondoso no siempre tiene la fruta más jugosa.”</p>
+<footer>— Proverbio panameño</footer>
+</blockquote>
 
-🇺🇾 "El error que otro cometa, no justifica el mío" <br />
-— Proverbio uruguayo
+<blockquote class="ac-quote">
+<p>🇺🇾 “El error que otro cometa, no justifica el mío”</p>
+<footer>— Proverbio uruguayo</footer>
+</blockquote>
 
-🇨🇦 "Ignoring isn't the same as ignorance, you have to work at it." <br />
-— Margaret Atwood (1939 - )
+<blockquote class="ac-quote">
+<p>🇨🇦 “Ignoring isn’t the same as ignorance, you have to work at it.”</p>
+<footer>— Margaret Atwood (1939 - )</footer>
+</blockquote>
 
-🇵🇪 "Sólo un idiota puede ser totalmente feliz." <br />
-— Mario Vargas Llosa (1936 - 2025)
+<blockquote class="ac-quote">
+<p>🇵🇪 “Sólo un idiota puede ser totalmente feliz.”</p>
+<footer>— Mario Vargas Llosa (1936 - 2025)</footer>
+</blockquote>
 
-🇸🇻 "Del dicho al hecho, hay un buen trecho." <br />
-— Proverbio salvadoreño
+<blockquote class="ac-quote">
+<p>🇸🇻 “Del dicho al hecho, hay un buen trecho.”</p>
+<footer>— Proverbio salvadoreño</footer>
+</blockquote>
 
-🇨🇳 "Reading ten thousand books is not as useful as traveling ten thousand miles." <br />
-— Chinese proverb
+<blockquote class="ac-quote">
+<p>🇨🇳 “Reading ten thousand books is not as useful as traveling ten thousand miles.”</p>
+<footer>— Chinese proverb</footer>
+</blockquote>
 
-🇦🇪 "Wishing does not make a poor man rich." <br />
-— Emirati proverb
+<blockquote class="ac-quote">
+<p>🇦🇪 “Wishing does not make a poor man rich.”</p>
+<footer>— Emirati proverb</footer>
+</blockquote>
 
-🇨🇭 "Reason does not come before years." <br />
-— Swiss proverb
+<blockquote class="ac-quote">
+<p>🇨🇭 “Reason does not come before years.”</p>
+<footer>— Swiss proverb</footer>
+</blockquote>
 
-🇱🇮 "Speaking comes by nature, silence by understanding." <br />
-— Liechtenstein proverb
+<blockquote class="ac-quote">
+<p>🇱🇮 “Speaking comes by nature, silence by understanding.”</p>
+<footer>— Liechtenstein proverb</footer>
+</blockquote>
 
-🇱🇺 "Necessity has no law." <br />
-— Luxembourg proverb
+<blockquote class="ac-quote">
+<p>🇱🇺 “Necessity has no law.”</p>
+<footer>— Luxembourg proverb</footer>
+</blockquote>
 
-🇦🇼 "When in doubt, restrain yourself." <br />
-— Aruban proverb
+<blockquote class="ac-quote">
+<p>🇦🇼 “When in doubt, restrain yourself.”</p>
+<footer>— Aruban proverb</footer>
+</blockquote>
 
-🇫🇮 "The brave will eat the soup." <br />
-— Finnish proverb
+<blockquote class="ac-quote">
+<p>🇫🇮 “The brave will eat the soup.”</p>
+<footer>— Finnish proverb</footer>
+</blockquote>
 
-🇨🇴 "El deber revolucionario de un escritor es escribir bien." <br />
-— Gabriel García Márquez (1927 - 2014)
+<blockquote class="ac-quote">
+<p>🇨🇴 “El deber revolucionario de un escritor es escribir bien.”</p>
+<footer>— Gabriel García Márquez (1927 - 2014)</footer>
+</blockquote>

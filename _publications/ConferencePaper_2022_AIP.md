@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1063/5.0081318"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-03640224"
 image: "GraphicalAbstract_Conf_2022_AIP.png"
-layout: none
+layout: collection-record
 date: 2022-04-06
 collection: publications
 category: conferences

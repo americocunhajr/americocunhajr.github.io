@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.21105/jose.00149"
 arxiv: 
 hal: 
 image: "GraphicalAbstract_Paper_2022_JOSE.png"
-layout: none
+layout: collection-record
 date: 2022-04-27
 collection: publications
 category: manuscripts

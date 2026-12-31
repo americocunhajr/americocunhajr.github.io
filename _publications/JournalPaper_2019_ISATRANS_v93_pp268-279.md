@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1016/j.isatra.2019.03.010"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01541169v2"
 image: "GraphicalAbstract_Paper_2019_ISATRANS.png"
-layout: none
+layout: collection-record
 date: 2019-03-15
 collection: publications
 category: manuscripts

@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: 
 image: "GraphicalAbstract_Conf_2024_ERMAC2024.png"
-layout: none
+layout: collection-record
 date: 2024-05-01
 collection: publications
 category: conferences

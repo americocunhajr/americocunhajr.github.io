@@ -7,6 +7,6 @@ website: "https://americocunha.org/MeanMedianLab/"
 github: "https://github.com/americocunhajr/MeanMedianLab"
 docs: "https://github.com/americocunhajr/MeanMedianLab#readme"
 download: "https://github.com/americocunhajr/MeanMedianLab/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01487351"
 image: "GraphicalAbstract_Conf_2013_COMPDYN2013.png"
-layout: none
+layout: collection-record
 date: 2013-06-15
 collection: publications
 category: conferences

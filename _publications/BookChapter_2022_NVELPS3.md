@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1007/978-3-030-96603-4_13"
 arxiv: 
 hal: 
 image: "GraphicalAbstract_BookChapter_2022_NVELPS3.png"
-layout: none
+layout: collection-record
 date: 2022-04-19
 collection: publications
 category: bookchapters

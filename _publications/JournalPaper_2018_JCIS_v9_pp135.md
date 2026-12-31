@@ -10,7 +10,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01471302"
 image: "GraphicalAbstract_Paper_2018_JCIS.png"
-layout: none
+layout: collection-record
 date: 2018-08-12
 collection: publications
 category: manuscripts

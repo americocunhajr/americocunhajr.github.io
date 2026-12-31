@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-02388460"
 image: "GraphicalAbstract_Conf_2019_COBEM2019-1.png"
-layout: none
+layout: collection-record
 date: 2019-11-15
 collection: publications
 category: conferences

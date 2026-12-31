@@ -10,7 +10,7 @@ pdf: "http://dx.doi.org/10.1007/978-3-319-55852-3_8"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01516295"
 image: "GraphicalAbstract_BookChapter_2017_PPHMES.png"
-layout: none
+layout: collection-record
 date: 2017-07-01
 collection: publications
 category: bookchapters

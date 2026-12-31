@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01473588"
 image: "GraphicalAbstract_Conf_2014_Uncertainties2014.png"
-layout: none
+layout: collection-record
 date: 2014-07-01
 collection: publications
 category: conferences

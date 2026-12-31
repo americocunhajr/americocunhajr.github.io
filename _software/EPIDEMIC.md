@@ -7,6 +7,6 @@ website: "http://epidemiccode.org"
 github: "https://github.com/americocunhajr/EPIDEMIC"
 docs: "https://github.com/americocunhajr/EPIDEMIC/blob/master/Docs/EPIDEMIC_Tutorial_EN.pdf"
 download: "https://github.com/americocunhajr/EPIDEMIC/zipball/master"
-layout: none
+layout: collection-record
 collection: software
 ---

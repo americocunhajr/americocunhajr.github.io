@@ -11,7 +11,7 @@ pdf: ""
 arxiv: 
 hal: ""
 image: "GraphicalAbstract_Conf_2026_CONEM2026-2.png"
-layout: none
+layout: collection-record
 date: 2026-09-01
 collection: publications
 category: conferences

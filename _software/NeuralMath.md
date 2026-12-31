@@ -7,6 +7,6 @@ website: "https://neuralmath.org"
 github: "https://github.com/americocunhajr/NeuralMath"
 docs: "https://neuralmath.org"
 download: "https://github.com/americocunhajr/NeuralMath/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

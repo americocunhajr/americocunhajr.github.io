@@ -1,5 +1,6 @@
 ---
-title: "🔒 Links"
+title: "Links"
+title_icon: "fas fa-link"
 permalink: /links/
 layout: single
 author_profile: true

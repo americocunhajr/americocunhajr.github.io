@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1007/s42417-026-02518-4"
 arxiv: "https://arxiv.org/abs/2605.05235" 
 hal: "https://hal.science/hal-05616438v1"
 image: "GraphicalAbstract_Paper_2026_JVET.png"
-layout: none
+layout: collection-record
 date: 2026-04-28
 collection: publications
 category: manuscripts

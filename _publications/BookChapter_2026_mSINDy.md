@@ -11,7 +11,7 @@ pdf: "https://hal.science/hal-05682155v1/file/Book-SciML-2026-Chap08-mSINDy.pdf"
 arxiv: 
 hal: "https://hal.science/hal-05682155"
 image: "GraphicalAbstract_BookChapter_2026_mSINDy.png"
-layout: none
+layout: collection-record
 date: 2026-11-01
 collection: publications
 category: bookchapters

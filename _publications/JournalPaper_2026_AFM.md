@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1002/adfm.79413"
 arxiv:
 hal:
 image: "GraphicalAbstract_Paper_2026_AFM.png"
-layout: none
+layout: collection-record
 date: 2026-11-07
 collection: publications
 category: manuscripts

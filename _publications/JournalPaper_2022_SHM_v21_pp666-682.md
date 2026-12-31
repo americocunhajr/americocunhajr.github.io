@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1177/14759217211007956"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-03225764"
 image: "GraphicalAbstract_Paper_2022_SHM.png"
-layout: none
+layout: collection-record
 date: 2022-01-01
 collection: publications
 category: manuscripts

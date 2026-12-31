@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1007/s40430-018-1464-2"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01927228"
 image: "GraphicalAbstract_Paper_2018_BSME.png"
-layout: none
+layout: collection-record
 date: 2018-11-13
 collection: publications
 category: manuscripts

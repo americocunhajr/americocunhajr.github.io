@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/CE-ABC"
 github: "https://github.com/americocunhajr/CE-ABC"
 docs: 
 download: "https://github.com/americocunhajr/CE-ABC/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

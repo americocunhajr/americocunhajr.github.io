@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1016/j.probengmech.2026.103943"
 arxiv: "https://arxiv.org/abs/2410.10830" 
 hal: "https://hal.science/hal-05616432v1"
 image: "GraphicalAbstract_Paper_2026_PREM.png"
-layout: none
+layout: collection-record
 date: 2026-05-07
 collection: publications
 category: manuscripts

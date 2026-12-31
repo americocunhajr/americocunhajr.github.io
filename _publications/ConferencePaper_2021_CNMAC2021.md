@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-03338666"
 image: "GraphicalAbstract_Conf_2021_CNMAC2021.png"
-layout: none
+layout: collection-record
 date: 2021-10-05
 collection: publications
 category: conferences

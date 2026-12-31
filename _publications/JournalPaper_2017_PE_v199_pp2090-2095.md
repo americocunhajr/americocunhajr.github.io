@@ -10,7 +10,7 @@ pdf: "http://dx.doi.org/10.1016/j.proeng.2017.09.480"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01590669"
 image: "GraphicalAbstract_Conf_2017_EURODYN1.png"
-layout: none
+layout: collection-record
 date: 2017-09-12
 collection: publications
 category: manuscripts

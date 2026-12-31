@@ -11,7 +11,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-03754827"
 image: "GraphicalAbstract_Conf_2022_BCCM2022.png"
-layout: none
+layout: collection-record
 date: 2022-09-01
 collection: publications
 category: conferences

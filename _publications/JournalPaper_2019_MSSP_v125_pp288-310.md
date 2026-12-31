@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1016/j.ymssp.2018.07.028"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01861850"
 image: "GraphicalAbstract_Paper_2019_MSSP1.png"
-layout: none
+layout: collection-record
 date: 2019-01-10
 collection: publications
 category: manuscripts

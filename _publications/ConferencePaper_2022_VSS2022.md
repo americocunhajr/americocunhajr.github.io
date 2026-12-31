@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1109/VSS57184.2022.9902105"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-03803863"
 image: "GraphicalAbstract_Conf_2022_VSS2022.png"
-layout: none
+layout: collection-record
 date: 2022-09-01
 collection: publications
 category: conferences

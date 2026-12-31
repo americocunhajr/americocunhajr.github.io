@@ -1,6 +1,7 @@
 ---
 layout: single
-title: "🎨 Nonlinear Art Gallery"
+title: "Nonlinear Art Gallery"
+title_icon: "fas fa-palette"
 permalink: /NonlinearArt/
 author_profile: true
 ---
@@ -17,34 +18,16 @@ author_profile: true
 
 ---
 
-<div class="gallery-container">
-  <table style="width: 100%; border-collapse: collapse; border: none; table-layout: fixed;">
-    
-    {% for art in site.NonlinearArt %}
-      {% for img in art.images %}
-      <tr>
-        <!-- Thumbnail (Left) -->
-        <td style="width: 120px; height: 100px; text-align: center; vertical-align: top; padding-right: 15px; border: none;">
-          <a href="{{ img }}" data-lightbox="{{ art.title }}" data-title="{{ art.title }}">
-            <img src="{{ img }}" alt="{{ Thumbnail }}" style="width: 120px; height: auto; max-height: 100px; border-radius: 4px; cursor: pointer;">
-          </a>
-        </td>
-        
-        <!-- Description and Reference (Only for first image) -->
-        {% if forloop.first %}
-        <td style="text-align: justify; vertical-align: middle; border: none;">
-          <p><strong>{{ art.title }}</strong> - {{ art.description }}</p>
-          <p><small>📖 <strong>Reference:</strong> {{ art.reference_text }}  
-            <a href="{{ art.reference_link }}" target="_blank">🔗 Read More Here</a></small></p>
-        </td>
-        {% else %}
-        <td style="text-align: justify; vertical-align: middle; border: none;"></td>
-        {% endif %}
-      </tr>
-      {% endfor %}
-    {% endfor %}
-    
-  </table>
+<div class="ac-catalog ac-art-catalog">
+{% for art in site.NonlinearArt %}
+  <article class="ac-art-card">
+    <div class="ac-art-header">
+      <h2 class="ac-art-title"><a href="{{ art.url | relative_url }}">{{ art.title | escape }}</a></h2>
+      <p>{{ art.description | escape }}</p>
+    </div>
+    {% include editorial-art.html record=art %}
+  </article>
+{% endfor %}
 </div>
 
 

@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/CROSS-OPT"
 github: "https://github.com/americocunhajr/CROSS-OPT"
 docs: 
 download: "https://github.com/americocunhajr/CROSS-OPT/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

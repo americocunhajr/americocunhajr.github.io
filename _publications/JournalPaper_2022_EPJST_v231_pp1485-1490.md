@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1140/epjs/s11734-022-00503-y"
 arxiv: ""
 hal: "https://hal.archives-ouvertes.fr/hal-03595971"
 image: "GraphicalAbstract_Paper_2022_EPJS.png"
-layout: none
+layout: collection-record
 date: 2022-03-03
 collection: publications
 category: manuscripts

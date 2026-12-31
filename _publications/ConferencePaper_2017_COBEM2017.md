@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01633207"
 image: "GraphicalAbstract_Conf_2017_COBEM2017.png"
-layout: none
+layout: collection-record
 date: 2017-12-05
 collection: publications
 category: conferences

@@ -11,7 +11,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-03635978"
 image: "GraphicalAbstract_Conf_2022_CREEM2022.png"
-layout: none
+layout: collection-record
 date: 2022-08-01
 collection: publications
 category: conferences

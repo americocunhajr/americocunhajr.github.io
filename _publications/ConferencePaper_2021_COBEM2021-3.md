@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-03425927"
 image: "GraphicalAbstract_Conf_2021_COBEM2021-3.png"
-layout: none
+layout: collection-record
 date: 2021-12-01
 collection: publications
 category: conferences

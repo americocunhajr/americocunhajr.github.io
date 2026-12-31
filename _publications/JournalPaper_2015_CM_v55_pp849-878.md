@@ -12,7 +12,7 @@ arxiv:
 hal: "https://hal.archives-ouvertes.fr/hal-01194190"
 video: "https://youtu.be/-4UVinZr4QQ?si=WOETWgv2l28TMDDZ"
 image: "GraphicalAbstract_Paper_2015_CM.png"
-layout: none
+layout: collection-record
 date: 2015-09-04
 collection: publications
 category: manuscripts

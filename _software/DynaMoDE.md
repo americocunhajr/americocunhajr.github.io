@@ -7,6 +7,6 @@ website: "https://dmdcode.org/"
 github: "https://github.com/americocunhajr/DynaMoDE"
 docs: "https://github.com/americocunhajr/DynaMoDE"
 download: "https://github.com/americocunhajr/DynaMoDE/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

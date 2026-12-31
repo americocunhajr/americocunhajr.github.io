@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01487344"
 image: "GraphicalAbstract_Conf_2017_DINAME2017.png"
-layout: none
+layout: collection-record
 date: 2017-03-15
 collection: publications
 category: conferences

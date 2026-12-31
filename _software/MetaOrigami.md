@@ -7,6 +7,6 @@ website: "http://metaorigami.org"
 github: "https://github.com/americocunhajr/MetaOrigami"
 docs: 
 download: "https://github.com/americocunhajr/MetaOrigami/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---

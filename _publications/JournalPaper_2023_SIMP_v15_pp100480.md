@@ -11,7 +11,7 @@ pdf: "https://doi.org/10.1016/j.simpa.2023.100480"
 arxiv: 
 hal: 
 image: "GraphicalAbstract_Paper_2023_SIMPAC1.png"
-layout: none
+layout: collection-record
 date: 2023-02-15
 collection: publications
 category: manuscripts

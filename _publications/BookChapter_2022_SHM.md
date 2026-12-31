@@ -12,7 +12,7 @@ pdf: "https://doi.org/10.4322/978-65-86503-88-3.c09"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-03811571"
 image: "GraphicalAbstract_BookChapter_2022_SHM.png"
-layout: none
+layout: collection-record
 date: 2022-10-01
 collection: publications
 category: bookchapters

@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01487364"
 image: "GraphicalAbstract_Conf_2012_Uncertainties2012.png"
-layout: none
+layout: collection-record
 date: 2012-03-15
 collection: publications
 category: conferences

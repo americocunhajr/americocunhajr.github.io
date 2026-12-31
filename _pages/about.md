@@ -21,7 +21,7 @@ My broader objective is to connect rigorous science with leadership and impact: 
 
 One example of public mathematical outreach is [BirthdayFractal](https://americocunhajr.github.io/BirthdayFractal/), an interactive exploration of Newton fractals generated from calendar dates, with accessible explanations and reproducible research code.
 
-## 🧭 Leadership
+## <i class="ac-section-icon fas fa-compass" aria-hidden="true"></i> Leadership
 
 Beyond research, I am engaged in scientific leadership, editorial work, and the governance of professional societies.
 
@@ -31,25 +31,25 @@ I have been elected President of the [Brazilian Association for Computational Me
 
 Previously, I served on the Council of the [Brazilian Society of Mechanical Sciences and Engineering (ABCM)](https://www.abcm.org.br){:target="_blank"}, including a term as Executive Secretary of its Committee on Nonlinear and Chaotic Phenomena. I also served as Coordinator of the Dynamics, Control and Applications Committee of the [Brazilian Society of Computational and Applied Mathematics (SBMAC)](https://www.sbmac.org.br){:target="_blank"}.
 
-## 🌍 Global Collaborations
+## <i class="ac-section-icon fas fa-globe" aria-hidden="true"></i> Global Collaborations
 
 My international research network includes active partnerships with institutions in Brazil 🇧🇷, the United States 🇺🇸, France 🇫🇷, Italy 🇮🇹, Poland 🇵🇱, Portugal 🇵🇹, Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿, England 🏴󠁧󠁢󠁥󠁮󠁧󠁿, China 🇨🇳, Russia 🇷🇺, Peru 🇵🇪, and Saudi Arabia 🇸🇦.
 
 Explore my academic missions on this [map](https://www.google.com/maps/d/viewer?mid=1FNzydcMk6KBmC95wmewKa-9ovvz8WjUx){:target="_blank"} 🗺️.
 
 
-## 🏅 Honors and Recognition
+## <i class="ac-section-icon fas fa-award" aria-hidden="true"></i> Honors and Recognition
 - ABMEC Award for Young Scientists
 - CNPq Research Fellow
 - FAPERJ Young Scientist Fellow
 
 
-## 📊 Collaboration Distance Metrics:
+## <i class="ac-section-icon fas fa-chart-bar" aria-hidden="true"></i> Collaboration Distance Metrics:
 - **[Erdös number](http://en.wikipedia.org/wiki/Erd%C5%91s_number){:target="_blank"}**: 4  
 - **[Einstein number](https://en.wikipedia.org/wiki/Albert_Einstein){:target="_blank"}**: 6  
 
 
-## 📜 Academic Lineage
+## <i class="ac-section-icon fas fa-scroll" aria-hidden="true"></i> Academic Lineage
 
 My academic lineage traces back to some of the greatest mathematicians in history, including Euler, Lagrange, Gauss, and Hilbert. Check my academic genealogy:
 
@@ -58,14 +58,14 @@ My academic lineage traces back to some of the greatest mathematicians in histor
 📌 [Math Genealogy Page](https://www.mathgenealogy.org/id.php?id=190869){:target="_blank"}
 
 
-## 📄 Curriculum Vitae
+## <i class="ac-section-icon far fa-file-alt" aria-hidden="true"></i> Curriculum Vitae
 For further information about myself or my work, please check my CVs here:
 
 📝 [CV in English](https://drive.google.com/file/d/1iJbq85CcZoDq4OFbepZKD0s_vgoZ4YaF/view?usp=sharing){:target="_blank"} <br> 
 📝 [CV in Portuguese (Lattes)](http://lattes.cnpq.br/5659403706694491){:target="_blank"}  
 
 
-## 🚀 Get in Touch!
+## <i class="ac-section-icon far fa-envelope" aria-hidden="true"></i> Get in Touch!
 📧 Email: <span id="email"></span>
 <script>
   document.getElementById("email").innerHTML = 

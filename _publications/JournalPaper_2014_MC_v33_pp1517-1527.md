@@ -11,7 +11,7 @@ pdf: "http://www.cimec.org.ar/ojs/index.php/mc/article/view/4750/4682"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01066580"
 image: "GraphicalAbstract_Paper_2014_MC.png"
-layout: none
+layout: collection-record
 date: 2014-08-20
 collection: publications
 category: manuscripts

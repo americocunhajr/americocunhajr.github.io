@@ -8,7 +8,7 @@ pdf:
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-01473583"
 image: "GraphicalAbstract_Conf_2015_COBEM2015-1.png"
-layout: none
+layout: collection-record
 date: 2015-11-22
 collection: publications
 category: conferences

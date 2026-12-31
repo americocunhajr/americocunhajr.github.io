@@ -8,7 +8,7 @@ pdf: "http://dx.doi.org/10.55592/cilamce.v6i06.10244"
 arxiv: 
 hal: 
 image: "GraphicalAbstract_Conf_2024_CILAMCE2024-2.png"
-layout: none
+layout: collection-record
 date: 2024-11-15
 collection: publications
 category: conferences

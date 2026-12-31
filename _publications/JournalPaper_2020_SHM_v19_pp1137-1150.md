@@ -10,7 +10,7 @@ pdf: "https://doi.org/10.1177/1475921719876086"
 arxiv: 
 hal: "https://hal.archives-ouvertes.fr/hal-02315958"
 image: "GraphicalAbstract_Paper_2020_SHM.png"
-layout: none
+layout: collection-record
 date: 2020-01-01
 collection: publications
 category: manuscripts

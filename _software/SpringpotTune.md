@@ -7,6 +7,6 @@ website: "https://americocunhajr.github.io/SpringpotTune"
 github: "https://github.com/americocunhajr/SpringpotTune"
 docs: 
 download: "https://github.com/americocunhajr/SpringpotTune/zipball/main"
-layout: none
+layout: collection-record
 collection: software
 ---
