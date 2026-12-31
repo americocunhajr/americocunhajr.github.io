@@ -10,7 +10,7 @@ doi: ""
 pdf: ""
 arxiv: 
 hal: ""
-image: "GraphicalAbstract_Conf_2026_CONEM2026-1.png"
+image: # Graphical abstract not yet in repository: GraphicalAbstract_Conf_2026_CONEM2026-1.png
 layout: collection-record
 date: 2026-09-01
 collection: publications
