@@ -11,13 +11,13 @@ redirect_from:
 
 ---
 
-I work in computational science and engineering, at the intersection of applied mathematics, engineering applications, data science, and artificial intelligence. My work focuses on understanding, predicting, and designing complex systems, particularly when nonlinearity, uncertainty, and interacting mechanisms make conventional approaches insufficient. Applications include mechanical metamaterials, energy harvesting, smart structures, and mathematical epidemiology.
+My research seeks to understand, predict, and design complex systems through the interplay of mathematics, computational modeling, engineering, and artificial intelligence. I am particularly interested in how nonlinearity, uncertainty, and data shape our understanding of physical systems and our ability to engineer new technologies.
 
-I hold a research faculty position at the [National Laboratory for Scientific Computing (LNCC)](https://www.gov.br/lncc/pt-br){:target="_blank"} and am Professor of Applied and Computational Mathematics at [Rio de Janeiro State University (UERJ)](https://www.uerj.br){:target="_blank"}, Brazil. In both roles, I lead research, teach, and supervise undergraduate and graduate students.
+I am Research Faculty at the [National Laboratory for Scientific Computing (LNCC)](https://www.gov.br/lncc/pt-br){:target="_blank"} and Professor of Applied and Computational Mathematics at [Rio de Janeiro State University (UERJ)](https://www.uerj.br){:target="_blank"}, Brazil. My activities combine scientific research, education, technology development, and interdisciplinary collaboration.
 
-My interests extend beyond producing scientific knowledge. I am particularly interested in how mathematical thinking, computational modeling, data, and AI can support innovation, technology development, risk assessment, and strategic decision-making in academia, industry, and public policy. During the COVID-19 pandemic, I coordinated *COVID-19: Observatório Fluminense*, an independent initiative that monitored the epidemic in the state of Rio de Janeiro and across Brazil.
+I see scientific leadership as a natural extension of research: advancing knowledge also requires developing people, fostering collaboration, strengthening scientific communities, and building the infrastructure that enables discovery. This perspective guides my involvement in scientific societies, editorial activities, [open-source software](/software/), and, more recently, the responsible integration of AI into scientific and engineering practice.
 
-My broader objective is to connect rigorous science with leadership and impact: building teams and collaborations, developing people and ideas, creating [computational tools](/software/), and translating complex problems into knowledge that supports better decisions and real-world solutions.
+Through these activities, I seek to contribute to both the advancement of science and the conditions that make it possible, connecting scientific knowledge with technological innovation and societal needs.
 
 One example of public mathematical outreach is [BirthdayFractal](https://americocunhajr.github.io/BirthdayFractal/), an interactive exploration of Newton fractals generated from calendar dates, with accessible explanations and reproducible research code.
 
