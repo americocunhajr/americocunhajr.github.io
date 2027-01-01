@@ -27,7 +27,7 @@ author:
   scopus           : #"https://www.scopus.com/authid/detail.uri?authorId=56068096100"
   semantic         : #"https://www.semanticscholar.org/author/Americo-Cunha/47058383"
   webofscience     : #"https://www.webofscience.com/wos/author/record/1767361"
-  lattes           : "http://lattes.cnpq.br/5659403706694491"
+  lattes           : "https://lattes.cnpq.br/5659403706694491"
 
 
   # Repositories
@@ -66,9 +66,7 @@ og_image                 : "americo.png"
 
 # Google Analytics (Optional)
 analytics:
-  provider               : "google-analytics-4"
-  google:
-    tracking_id          : "G-XXXXXXX" # Replace with your Google Analytics ID
+  provider               : false # Enable only with a valid tracking ID
 
 # =====================================================
 # Site Settings
@@ -101,7 +99,7 @@ masthead:
 # =====================================================
 # Plugins
 # =====================================================
-remote_theme: "mmistakes/minimal-mistakes"
+remote_theme: "mmistakes/minimal-mistakes@fc49a0a119f2d447665f4f2f5a6c3d0ca8e13b14"
 
 plugins:
   - jekyll-remote-theme
@@ -173,6 +171,20 @@ exclude:
   - assets/js/plugins
   - assets/js/vendor
   - Gemfile
+  - Gemfile.lock
+  - package.json
+  - package-lock.json
+  - Dockerfile
+  - CONTRIBUTING.md
+  - SECURITY.md
+  - markdown_generator
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap/leaflet_dist/leaflet.markercluster-src.js
+  - talkmap/leaflet_dist/leaflet.markercluster.js
+  - talkmap/leaflet_dist/MarkerCluster.css
+  - talkmap/leaflet_dist/MarkerCluster.Default.css
+  - .github
   - LICENSE
   - node_modules
   - README

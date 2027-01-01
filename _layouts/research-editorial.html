@@ -2,6 +2,8 @@
 <html lang="{{ page.lang | default: site.locale | default: 'en-US' | replace: '_', '-' }}">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'none'; script-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title | escape }} | {{ site.title | escape }}</title>
 <meta name="description" content="{{ page.description | escape }}">

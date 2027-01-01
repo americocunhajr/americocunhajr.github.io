@@ -1,6 +1,8 @@
 {% include base_path %}
 
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 
 {% include seo.html %}
 
@@ -11,9 +13,7 @@
 <meta name="MobileOptimized" content="320">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<script>
-  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
-</script>
+<script src="{{ base_path }}/assets/js/site-head.js"></script>
 
 <!-- For all browsers -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css">

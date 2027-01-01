@@ -8,6 +8,5 @@ local/
 # Ignore the Gemfile that is generated
 Gemfile.lock
 
-# Ingore files created by npm
+# Ignore npm install output; keep package-lock.json under version control
 node_modules
-package-lock.json

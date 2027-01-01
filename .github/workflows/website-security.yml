@@ -1,0 +1,44 @@
+name: Website validation
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate build and security
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - name: Check locked npm dependencies
+        run: npm audit --package-lock-only --audit-level=high
+      - name: Check JavaScript syntax
+        run: |
+          node --check assets/js/site-head.js
+          node --check assets/js/site-menus.js
+          node --check talkmap/map.js
+      - name: Build site using GitHub Pages
+        uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1
+        with:
+          source: ./
+          destination: ./_site
+          future: true
+      - name: Validate built pages and security
+        run: python3 .github/scripts/validate_site.py _site
+      - name: Check live HTTPS availability on scheduled runs
+        if: github.event_name == 'schedule'
+        run: |
+          for url in https://americocunha.org/ https://americocunha.org/pt/ https://americocunha.org/research/ https://americocunha.org/pt/research/; do
+            curl --fail --silent --show-error --location --proto '=https' --max-time 30 "$url" -o /dev/null
+          done
