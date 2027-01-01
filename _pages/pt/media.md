@@ -53,6 +53,18 @@ Uma seleção de ensaios, atividades de divulgação científica, entrevistas, p
   </li>
 </ul>
 
+### Superinteressante
+
+<ul class="social-icons">
+
+  <li>
+    <a href="https://super.abril.com.br/tecnologia/previsao-de-sam-altman-de-avancar-1000-anos-de-ciencia-em-1-e-apenas-argumento-de-venda/" target="_blank" rel="noopener noreferrer">
+      <i class="fas fa-newspaper" aria-hidden="true"></i>
+      Previsão de Sam Altman de avançar 1000 anos de ciência em 1 é apenas argumento de venda
+    </a>
+  </li>
+</ul>
+
 ### Ciência Hoje
 
 <ul class="social-icons">
