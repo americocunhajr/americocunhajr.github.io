@@ -21,8 +21,6 @@ One example of public mathematical outreach is [BirthdayFractal](https://americo
 
 ## <i class="ac-section-icon fas fa-compass" aria-hidden="true"></i> Leadership
 
-Beyond research, I am engaged in scientific leadership, editorial work, and the governance of professional societies.
-
 I serve as Editor of [*Nonlinear Dynamics*](https://link.springer.com/journal/11071){:target="_blank"} and as Associate Editor of the [*Journal of Vibration and Acoustics*](https://asmedigitalcollection.asme.org/vibrationacoustics){:target="_blank"} (ASME) and the [*Journal of Vibration Engineering & Technologies*](https://link.springer.com/journal/42417){:target="_blank"} (Springer Nature). I previously served as an Affiliated Editor of [*PLOS ONE*](https://journals.plos.org/plosone/){:target="_blank"}.
 
 I serve as President of the [Brazilian Association for Computational Methods in Engineering (ABMEC)](https://www.abmec.org.br){:target="_blank"} for the 2027–2028 term. I am also an elected Board Member of the [International Society of Nonlinear Dynamics (NoDyS)](https://nodys.org/){:target="_blank"}, based in Rome, Italy, and its only elected representative from the Southern Hemisphere.
