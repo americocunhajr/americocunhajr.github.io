@@ -1,7 +1,6 @@
 from html.parser import HTMLParser
 from pathlib import Path
 import sys
-import re
 
 root = Path(sys.argv[1])
 routes = ("index.html", "pt/index.html", "research/index.html", "pt/research/index.html",
@@ -46,9 +45,6 @@ for file in root.rglob("*.html"):
     audit = Audit()
     audit.feed(file.read_text(encoding="utf-8", errors="replace"))
     if audit.policy:
-        if audit.inline:
-            for snippet in re.findall(r'<script>(.*?)</script>', file.read_text(encoding='utf-8'), re.S):
-                print('Executable inline script excerpt:', repr(snippet[:250]), flush=True)
         assert not audit.inline and not audit.events, f"Inline executable code violates CSP: {file} scripts={audit.inline} handlers={audit.events}"
         assert all(hashval for _, hashval in audit.external), f"Unpinned external script: {file}"
         assert not audit.bad, f"Insecure loaded resource: {file}"
