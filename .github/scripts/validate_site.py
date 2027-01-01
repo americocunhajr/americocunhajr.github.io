@@ -33,10 +33,10 @@ class Audit(HTMLParser):
                 if src.startswith(("https:", "http:", "//")) and not src.startswith("https://americocunha.org/"):
                     self.external.append((src, attrs.get("integrity")))
             elif attrs.get("type", "").lower() not in ("application/ld+json", "application/json"):
-                self.inline.append(tag)
+                self.inline.append(self.get_starttag_text())
         for key in attrs:
             if key.startswith("on") and len(key) > 2:
-                self.events.append(key)
+                self.events.append((tag, key))
         if tag in ("script", "img", "iframe", "link", "source", "video", "audio"):
             for key in ("src", "href", "poster"):
                 if (attrs.get(key) or "").startswith("http://"):
@@ -45,7 +45,7 @@ for file in root.rglob("*.html"):
     audit = Audit()
     audit.feed(file.read_text(encoding="utf-8", errors="replace"))
     if audit.policy:
-        assert not audit.inline and not audit.events, f"Inline executable code violates CSP: {file}"
+        assert not audit.inline and not audit.events, f"Inline executable code violates CSP: {file} scripts={audit.inline} handlers={audit.events}"
         assert all(hashval for _, hashval in audit.external), f"Unpinned external script: {file}"
         assert not audit.bad, f"Insecure loaded resource: {file}"
 for route in routes[:-1]:
