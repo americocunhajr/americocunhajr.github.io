@@ -15,9 +15,7 @@ My research seeks to understand, predict, and design complex systems through the
 
 I am a computational scientist at the [National Laboratory for Scientific Computing (LNCC)](https://www.gov.br/lncc/pt-br){:target="_blank"} and Professor of Applied and Computational Mathematics at [Rio de Janeiro State University (UERJ)](https://www.uerj.br){:target="_blank"}, Brazil. My activities combine scientific research, education, technology development, and interdisciplinary collaboration.
 
-I see scientific leadership as a natural extension of research: advancing knowledge also requires developing people, fostering collaboration, strengthening scientific communities, and building the infrastructure that enables discovery. This perspective guides my involvement in scientific societies, editorial activities, [open-source software](/software/), and, more recently, the responsible integration of AI into scientific and engineering practice.
-
-Through these activities, I seek to contribute to both the advancement of science and the conditions that make it possible, connecting scientific knowledge with technological innovation and societal needs.
+Over the past decade, I have led research projects, supervised young researchers, and developed interdisciplinary collaborations across institutions and countries. My activities also extend to scientific societies, editorial work, [open-source software development](/software/), and, more recently, the integration of artificial intelligence into scientific and engineering practice.
 
 One example of public mathematical outreach is [BirthdayFractal](https://americocunhajr.github.io/BirthdayFractal/), an interactive exploration of Newton fractals generated from calendar dates, with accessible explanations and reproducible research code.
 
