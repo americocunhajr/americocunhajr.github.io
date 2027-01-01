@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="{{ site.locale | default: 'en-US' | replace: '_', '-' }}">
+<html lang="{{ page.lang | default: site.locale | default: 'en-US' | replace: '_', '-' }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title | escape }} | {{ site.title | escape }}</title>
 <meta name="description" content="{{ page.description | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
+{% include language-alternates.html %}
 <meta property="og:title" content="{{ page.title | escape }} | {{ site.title | escape }}">
 <meta property="og:description" content="{{ page.description | escape }}">
 <link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}?v=ai4science-20261228">
@@ -18,11 +19,11 @@
     <link rel="stylesheet" href="{{ '/assets/css/site-refinements.css' | relative_url }}?v=20261231-editorial">
 </head>
 <body class="ac-site-research">
-<a class="skip" href="#research-content">Skip to content</a>
+<a class="skip" href="#research-content">{% if page.lang == 'pt-BR' %}Ir para o conteúdo{% else %}Skip to content{% endif %}</a>
 {% include profile-rail.html %}
 {% include masthead.html %}
 <div class="research-layout">
-  <aside class="research-desktop-profile" aria-label="Author profile">
+  <aside class="research-desktop-profile" aria-label="{% if page.lang == 'pt-BR' %}Perfil do autor{% else %}Author profile{% endif %}">
     {% include author-profile.html %}
   </aside>
   {{ content }}

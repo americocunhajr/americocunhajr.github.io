@@ -1,18 +1,24 @@
+{% include language-routes.html %}
+{% assign ac_nav_url = ac_en_url %}
 <header class="ac-site-header" role="banner">
   <div class="ac-site-inner">
-    <a class="ac-site-brand" href="{{ '/about/' | relative_url }}">{{ site.title | escape }}</a>
-    <nav class="ac-site-nav" aria-label="Site navigation">
+    <a class="ac-site-brand" href="{% if ac_is_pt %}{{ '/pt/' | relative_url }}{% else %}{{ '/about/' | relative_url }}{% endif %}">{{ site.title | escape }}</a>
+    <nav class="ac-site-nav" aria-label="{% if ac_is_pt %}Navegação do site{% else %}Site navigation{% endif %}">
       {% for item in site.data.navigation.main %}
         {% assign section_length = item.url | size %}
-        {% assign page_section = page.url | slice: 0, section_length %}
+        {% assign page_section = ac_nav_url | slice: 0, section_length %}
         {% assign active = false %}
-        {% if page.url == item.url or page_section == item.url %}
+        {% if ac_nav_url == item.url or page_section == item.url %}
           {% assign active = true %}
-        {% elsif page.url == "/" and item.url == "/about/" %}
+        {% elsif ac_nav_url == "/" and item.url == "/about/" %}
           {% assign active = true %}
         {% endif %}
-        <a href="{{ item.url | relative_url }}"{% if active %} class="current" aria-current="{% if page.url == item.url or page.url == '/' %}page{% else %}true{% endif %}"{% endif %}>{{ item.title | escape }}</a>
+        <a href="{% if ac_is_pt %}{% if item.url == '/about/' %}{{ '/pt/' | relative_url }}{% else %}{{ item.url | prepend: '/pt' | relative_url }}{% endif %}{% else %}{{ item.url | relative_url }}{% endif %}"{% if active %} class="current" aria-current="{% if ac_nav_url == item.url or ac_nav_url == '/' %}page{% else %}true{% endif %}"{% endif %}>{% if ac_is_pt %}{{ item.title_pt | default: item.title | escape }}{% else %}{{ item.title | escape }}{% endif %}</a>
       {% endfor %}
+      <span class="ac-language-switch" role="group" aria-label="{% if ac_is_pt %}Idioma{% else %}Language{% endif %}">
+        <a class="ac-language{% unless ac_is_pt %} is-active{% endunless %}" href="{{ ac_en_url | relative_url }}" hreflang="en" lang="en" title="English" aria-label="English"{% unless ac_is_pt %} aria-current="true"{% endunless %}><img src="{{ '/assets/images/flags/en-us.svg' | relative_url }}" alt="" width="22" height="15"> <span>EN</span></a>
+        <a class="ac-language{% if ac_is_pt %} is-active{% endif %}" href="{{ ac_pt_url | relative_url }}" hreflang="pt-BR" lang="pt-BR" title="Português (Brasil)" aria-label="Português (Brasil)"{% if ac_is_pt %} aria-current="true"{% endif %}><img src="{{ '/assets/images/flags/pt-br.svg' | relative_url }}" alt="" width="22" height="15"> <span>PT</span></a>
+      </span>
     </nav>
   </div>
 </header>

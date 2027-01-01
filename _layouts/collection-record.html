@@ -2,40 +2,54 @@
 layout: default
 author_profile: true
 ---
+{% assign ac_record = page %}
+{% assign ac_record_collection = page.collection %}
+{% if page.record_collection %}
+  {% assign ac_record_collection = page.record_collection %}
+  {% case ac_record_collection %}
+    {% when 'publications' %}{% assign ac_records = site.publications %}
+    {% when 'software' %}{% assign ac_records = site.software %}
+    {% when 'NonlinearArt' %}{% assign ac_records = site.NonlinearArt %}
+  {% endcase %}
+  {% assign ac_record = ac_records | where: 'url', page.original_url | first %}
+  {% unless ac_record %}
+    {% assign ac_record = ac_records | where: 'title', page.record_title | first %}
+  {% endunless %}
+{% endif %}
 <div id="main" role="main">
   {% include sidebar.html %}
   <article class="page ac-record-page" itemscope itemtype="https://schema.org/CreativeWork">
     <div class="page__inner-wrap">
       <header>
-        {% case page.collection %}
-          {% when 'publications' %}<a class="ac-record-back" href="{{ '/publications/' | relative_url }}">All publications</a>
-          {% when 'software' %}<a class="ac-record-back" href="{{ '/software/' | relative_url }}">All software</a>
-          {% when 'NonlinearArt' %}<a class="ac-record-back" href="{{ '/NonlinearArt/' | relative_url }}">Nonlinear Art Gallery</a>
+        {% case ac_record_collection %}
+          {% when 'publications' %}<a class="ac-record-back" href="{% if page.lang == 'pt-BR' %}{{ '/pt/publications/' | relative_url }}{% else %}{{ '/publications/' | relative_url }}{% endif %}">{% if page.lang == 'pt-BR' %}Todas as publicações{% else %}All publications{% endif %}</a>
+          {% when 'software' %}<a class="ac-record-back" href="{% if page.lang == 'pt-BR' %}{{ '/pt/software/' | relative_url }}{% else %}{{ '/software/' | relative_url }}{% endif %}">{% if page.lang == 'pt-BR' %}Todos os softwares{% else %}All software{% endif %}</a>
+          {% when 'NonlinearArt' %}<a class="ac-record-back" href="{% if page.lang == 'pt-BR' %}{{ '/pt/NonlinearArt/' | relative_url }}{% else %}{{ '/NonlinearArt/' | relative_url }}{% endif %}">{% if page.lang == 'pt-BR' %}Galeria de arte não linear{% else %}Nonlinear Art Gallery{% endif %}</a>
         {% endcase %}
         <h1 class="page__title" itemprop="headline">{{ page.title | escape }}</h1>
       </header>
       <section class="page__content ac-record-detail" itemprop="text">
-        {% case page.collection %}
+        {% case ac_record_collection %}
           {% when 'publications' %}
             <div class="ac-record-card">
-              <div class="ac-record-copy">{% include editorial-publication.html record=page %}</div>
-              {% if page.image %}
-                {% assign image_path = page.image | prepend: '/publications/' | relative_url %}
-                <a class="ac-record-image" href="{{ image_path }}" target="_blank" rel="noopener" title="Open publication figure at full size"><img src="{{ image_path }}" alt="Publication figure for {{ page.title | escape }}"></a>
+              <div class="ac-record-copy">{% include editorial-publication.html record=ac_record %}</div>
+              {% if ac_record.image %}
+                {% assign image_path = ac_record.image | prepend: '/publications/' | relative_url %}
+                <a class="ac-record-image" href="{{ image_path }}" target="_blank" rel="noopener" title="{% if page.lang == 'pt-BR' %}Abrir figura da publicação em tamanho original{% else %}Open publication figure at full size{% endif %}"><img src="{{ image_path }}" alt="{% if page.lang == 'pt-BR' %}Figura da publicação {% else %}Publication figure for {% endif %}{{ page.title | escape }}"></a>
               {% endif %}
             </div>
           {% when 'software' %}
             <div class="ac-record-card">
-              {% if page.logo %}
-                {% if page.logo contains '://' %}{% assign image_path = page.logo %}{% else %}{% assign image_path = page.logo | prepend: '/software/' | relative_url %}{% endif %}
-                <a class="ac-record-image ac-software-logo" href="{{ image_path }}" target="_blank" rel="noopener" title="Open logo at full size"><img src="{{ image_path }}" alt="{{ page.title | escape }} logo"></a>
+              {% if ac_record.logo %}
+                {% if ac_record.logo contains '://' %}{% assign image_path = ac_record.logo %}{% else %}{% assign image_path = ac_record.logo | prepend: '/software/' | relative_url %}{% endif %}
+                <a class="ac-record-image ac-software-logo" href="{{ image_path }}" target="_blank" rel="noopener" title="{% if page.lang == 'pt-BR' %}Abrir logotipo em tamanho original{% else %}Open logo at full size{% endif %}"><img src="{{ image_path }}" alt="{{ page.title | escape }} {% if page.lang == 'pt-BR' %}— logotipo{% else %}logo{% endif %}"></a>
               {% endif %}
-              <div class="ac-record-copy">{% include editorial-software.html record=page %}</div>
+              <div class="ac-record-copy">{% include editorial-software.html record=ac_record %}</div>
             </div>
           {% when 'NonlinearArt' %}
             <div class="ac-art-card">
-              {% if page.description %}<p>{{ page.description | escape }}</p>{% endif %}
-              {% include editorial-art.html record=page %}
+              {% if ac_record.description %}<p>{% if page.lang == 'pt-BR' %}{{ ac_record.description_pt | default: ac_record.description | escape }}{% else %}{{ ac_record.description | escape }}{% endif %}</p>{% endif %}
+              {% include editorial-art.html record=ac_record %}
             </div>
         {% endcase %}
         {{ content }}

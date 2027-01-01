@@ -1,0 +1,6 @@
+{% include language-routes.html %}
+{% if ac_has_translation %}
+<link rel="alternate" hreflang="en" href="{{ ac_en_url | absolute_url }}">
+<link rel="alternate" hreflang="pt-BR" href="{{ ac_pt_url | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ ac_en_url | absolute_url }}">
+{% endif %}

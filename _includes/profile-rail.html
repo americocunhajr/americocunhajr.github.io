@@ -1,12 +1,12 @@
-<aside class="ac-profile-rail" aria-label="Author profile">
-  <a class="ac-profile-photo" href="{{ '/' | relative_url }}" aria-label="{{ site.author.name | default: site.title | escape }} — Home" title="{{ site.author.name | default: site.title | escape }}{% if site.author.bio %} — {{ site.author.bio | escape }}{% endif %}">
+<aside class="ac-profile-rail" aria-label="{% if page.lang == 'pt-BR' %}Perfil do autor{% else %}Author profile{% endif %}">
+  <a class="ac-profile-photo" href="{% if page.lang == 'pt-BR' %}{{ '/pt/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" aria-label="{{ site.author.name | default: site.title | escape }} — {% if page.lang == 'pt-BR' %}Início{% else %}Home{% endif %}" title="{{ site.author.name | default: site.title | escape }}{% if site.author.bio %} — {% if page.lang == 'pt-BR' %}Trabalho com sistemas não lineares{% else %}{{ site.author.bio | escape }}{% endif %}{% endif %}">
     {% if site.author.avatar contains '://' %}
       <img src="{{ site.author.avatar }}" alt="{{ site.author.name | default: site.title | escape }}">
     {% else %}
       <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name | default: site.title | escape }}">
     {% endif %}
   </a>
-  <nav class="ac-profile-links" aria-label="Personal and academic profiles">
+  <nav class="ac-profile-links" aria-label="{% if page.lang == 'pt-BR' %}Perfis pessoais e acadêmicos{% else %}Personal and academic profiles{% endif %}">
     {% if site.author.lattes %}<a href="{{ site.author.lattes }}" aria-label="Curriculum Vitae (Lattes)" title="Curriculum Vitae (Lattes)" target="_blank" rel="noopener"><i class="ai ai-lattes" aria-hidden="true"></i><span>Lattes</span></a>{% endif %}
     {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}" aria-label="Google Scholar" title="Google Scholar" target="_blank" rel="noopener"><i class="ai ai-google-scholar" aria-hidden="true"></i><span>Scholar</span></a>{% endif %}
     {% if site.author.researchgate %}<a href="{{ site.author.researchgate }}" aria-label="ResearchGate" title="ResearchGate" target="_blank" rel="noopener"><i class="fab fa-researchgate" aria-hidden="true"></i><span>RGate</span></a>{% endif %}

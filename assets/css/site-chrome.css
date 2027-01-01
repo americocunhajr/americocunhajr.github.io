@@ -99,3 +99,10 @@ body.ac-site-standard > #main { margin-bottom: 3rem; }
 @media print {
   .ac-site-header, .ac-site-footer { display: none !important; }
 }
+
+/* Bilingual navigation: keep the language options together on wrapped menus. */
+.ac-language-switch { display:inline-flex; align-items:center; gap:9px; white-space:nowrap; border-left:1px solid #35444e; padding-left:13px; }
+.ac-site-nav .ac-language { display:inline-flex; align-items:center; gap:4px; padding:3px 2px; border-bottom:2px solid transparent; font-size:11px; letter-spacing:.035em; }
+.ac-site-nav .ac-language img { width:22px; height:15px; object-fit:cover; border-radius:2px; display:block; }
+.ac-site-nav .ac-language.is-active { color:#8bd4cd !important; border-bottom-color:#8bd4cd; }
+@media (max-width:760px) { .ac-language-switch { padding-left:9px; } }

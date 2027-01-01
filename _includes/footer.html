@@ -1,8 +1,8 @@
 <footer class="ac-site-footer" role="contentinfo">
   <div class="ac-site-inner">
-    <div><a class="ac-site-brand" href="{{ '/about/' | relative_url }}">{{ site.title | escape }}</a></div>
-    <nav class="ac-site-profiles" aria-label="Academic profiles">
-      <a href="https://busca-cv-lattes.cnpq.br/curriculo/5659403706694491">Lattes CV</a>
+    <div><a class="ac-site-brand" href="{% if page.lang == 'pt-BR' %}{{ '/pt/' | relative_url }}{% else %}{{ '/about/' | relative_url }}{% endif %}">{{ site.title | escape }}</a></div>
+    <nav class="ac-site-profiles" aria-label="{% if page.lang == 'pt-BR' %}Perfis acadêmicos{% else %}Academic profiles{% endif %}">
+      <a href="https://busca-cv-lattes.cnpq.br/curriculo/5659403706694491">{% if page.lang == 'pt-BR' %}Currículo Lattes{% else %}Lattes CV{% endif %}</a>
       <a href="https://orcid.org/0000-0002-8342-0363">ORCID</a>
       <a href="https://scholar.google.com/citations?user=4r36RpoAAAAJ&amp;hl=en">Google Scholar</a>
       <a href="https://github.com/americocunhajr">GitHub</a>

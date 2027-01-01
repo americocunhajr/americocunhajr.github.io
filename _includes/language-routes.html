@@ -1,0 +1,19 @@
+{% assign ac_is_pt = false %}
+{% if page.lang == 'pt-BR' %}{% assign ac_is_pt = true %}{% endif %}
+{% assign ac_en_url = page.url %}
+{% assign ac_pt_url = '/pt/' %}
+{% assign ac_has_translation = false %}
+{% if ac_is_pt %}
+  {% assign ac_pt_url = page.url %}
+  {% assign ac_en_url = page.original_url | default: '/' %}
+  {% assign ac_has_translation = true %}
+{% else %}
+  {% assign ac_translation = site.pages | where: 'original_url', page.url | first %}
+  {% unless ac_translation %}
+    {% if page.collection %}{% assign ac_translation = site.pages | where: 'record_collection', page.collection | where: 'record_title', page.title | first %}{% endif %}
+  {% endunless %}
+  {% if ac_translation %}
+    {% assign ac_pt_url = ac_translation.url %}
+    {% assign ac_has_translation = true %}
+  {% endif %}
+{% endif %}

@@ -1,8 +1,8 @@
 {% assign soft = include.record %}
-{% if soft.description %}<p class="ac-record-description">{{ soft.description | escape }}</p>{% endif %}
+{% if soft.description %}<p class="ac-record-description">{% if page.lang == 'pt-BR' %}{{ soft.description_pt | default: soft.description | escape }}{% else %}{{ soft.description | escape }}{% endif %}</p>{% endif %}
 <div class="ac-record-actions">
 {% if soft.website %}<a class="btn" href="{{ soft.website | escape }}" target="_blank" rel="noopener"><i class="fas fa-globe" aria-hidden="true"></i> URL</a>{% endif %}
 {% if soft.github %}<a class="btn" href="{{ soft.github | escape }}" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>{% endif %}
-{% if soft.docs %}<a class="btn" href="{{ soft.docs | escape }}" target="_blank" rel="noopener"><i class="far fa-file-alt" aria-hidden="true"></i> Documentation</a>{% endif %}
-{% if soft.download %}<a class="btn" href="{{ soft.download | escape }}" target="_blank" rel="noopener"><i class="fas fa-download" aria-hidden="true"></i> Download</a>{% endif %}
+{% if soft.docs %}<a class="btn" href="{{ soft.docs | escape }}" target="_blank" rel="noopener"><i class="far fa-file-alt" aria-hidden="true"></i> {% if page.lang == 'pt-BR' %}Documentação{% else %}Documentation{% endif %}</a>{% endif %}
+{% if soft.download %}<a class="btn" href="{{ soft.download | escape }}" target="_blank" rel="noopener"><i class="fas fa-download" aria-hidden="true"></i> {% if page.lang == 'pt-BR' %}Baixar{% else %}Download{% endif %}</a>{% endif %}
 </div>

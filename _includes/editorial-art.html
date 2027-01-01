@@ -1,10 +1,12 @@
 {% assign art = include.record %}
+{% assign display_art_title = art.title %}
+{% if page.lang == 'pt-BR' %}{% assign display_art_title = art.title_pt | default: art.title %}{% endif %}
 <div class="ac-art-grid">
 {% for img in art.images %}
   {% assign image_path = img | prepend: '/NonlinearArt/' | relative_url %}
-  <a class="ac-record-image" href="{{ image_path }}" target="_blank" rel="noopener" title="Open {{ art.title | escape }} at full size">
-    <img src="{{ image_path }}" alt="{{ art.title | escape }}{% if forloop.length > 1 %} — view {{ forloop.index }}{% endif %}" loading="lazy" decoding="async">
+  <a class="ac-record-image" href="{{ image_path }}" target="_blank" rel="noopener" title="{% if page.lang == 'pt-BR' %}Abrir{% else %}Open{% endif %} {{ display_art_title | escape }} {% if page.lang == 'pt-BR' %}em tamanho original{% else %}at full size{% endif %}">
+    <img src="{{ image_path }}" alt="{{ display_art_title | escape }}{% if forloop.length > 1 %} — {% if page.lang == 'pt-BR' %}vista{% else %}view{% endif %} {{ forloop.index }}{% endif %}" loading="lazy" decoding="async">
   </a>
 {% endfor %}
 </div>
-{% if art.reference_text %}<p class="ac-art-reference"><strong>Reference:</strong> {{ art.reference_text | escape }}{% if art.reference_link %} <a href="{{ art.reference_link | escape }}" target="_blank" rel="noopener">Read More Here</a>{% endif %}</p>{% endif %}
+{% if art.reference_text %}<p class="ac-art-reference"><strong>{% if page.lang == 'pt-BR' %}Referência:{% else %}Reference:{% endif %}</strong> {{ art.reference_text | escape }}{% if art.reference_link %} <a href="{{ art.reference_link | escape }}" target="_blank" rel="noopener">{% if page.lang == 'pt-BR' %}Leia mais{% else %}Read More Here{% endif %}</a>{% endif %}</p>{% endif %}
