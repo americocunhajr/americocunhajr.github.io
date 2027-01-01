@@ -27,6 +27,7 @@ jobs:
         run: |
           node --check assets/js/site-head.js
           node --check assets/js/site-menus.js
+          node --check assets/js/site-contact.js
           node --check talkmap/map.js
       - name: Build site using GitHub Pages
         uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1

@@ -63,7 +63,4 @@ For further information about myself or my work, please check my CVs here:
 
 ## <i class="ac-section-icon far fa-envelope" aria-hidden="true"></i> Get in Touch!
 📧 Email: <span id="email"></span>
-<script>
-  document.getElementById("email").innerHTML = 
-    '<a href="mailto:' + 'americo' + '@' + 'lncc' + '.' + 'br">' + 'americo' + '@' + 'lncc' + '.' + 'br' + '</a>';
-</script>
+<script src="/assets/js/site-contact.js"></script>

@@ -57,7 +57,4 @@ Para mais informações sobre minha trajetória e meu trabalho, consulte meus cu
 
 ## <i class="ac-section-icon far fa-envelope" aria-hidden="true"></i> Contato
 📧 E-mail: <span id="email"></span>
-<script>
-  document.getElementById("email").innerHTML =
-    '<a href="mailto:' + 'americo' + '@' + 'lncc' + '.' + 'br">' + 'americo' + '@' + 'lncc' + '.' + 'br' + '</a>';
-</script>
+<script src="/assets/js/site-contact.js"></script>
