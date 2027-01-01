@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "About me"
-description: "Americo Cunha Jr is a research scientist at LNCC and professor at UERJ specializing in nonlinear dynamics, uncertainty quantification, computational mechanics and scientific machine learning."
+description: "Americo Cunha Jr is a computational scientist at LNCC and professor at UERJ specializing in nonlinear dynamics, uncertainty quantification, computational mechanics and scientific machine learning."
 permalink: /
 author_profile: true
 redirect_from: 
@@ -13,7 +13,7 @@ redirect_from:
 
 My research seeks to understand, predict, and design complex systems through the interplay of mathematics, computational modeling, engineering, and artificial intelligence. I am particularly interested in how nonlinearity, uncertainty, and data shape our understanding of physical systems and our ability to engineer new technologies.
 
-I am Research Faculty at the [National Laboratory for Scientific Computing (LNCC)](https://www.gov.br/lncc/pt-br){:target="_blank"} and Professor of Applied and Computational Mathematics at [Rio de Janeiro State University (UERJ)](https://www.uerj.br){:target="_blank"}, Brazil. My activities combine scientific research, education, technology development, and interdisciplinary collaboration.
+I am a computational scientist at the [National Laboratory for Scientific Computing (LNCC)](https://www.gov.br/lncc/pt-br){:target="_blank"} and Professor of Applied and Computational Mathematics at [Rio de Janeiro State University (UERJ)](https://www.uerj.br){:target="_blank"}, Brazil. My activities combine scientific research, education, technology development, and interdisciplinary collaboration.
 
 I see scientific leadership as a natural extension of research: advancing knowledge also requires developing people, fostering collaboration, strengthening scientific communities, and building the infrastructure that enables discovery. This perspective guides my involvement in scientific societies, editorial activities, [open-source software](/software/), and, more recently, the responsible integration of AI into scientific and engineering practice.
 
