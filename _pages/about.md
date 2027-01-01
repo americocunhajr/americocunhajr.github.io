@@ -17,8 +17,6 @@ I am a computational scientist at the [National Laboratory for Scientific Comput
 
 Over the past decade, I have led research projects, supervised young researchers, and developed interdisciplinary collaborations across institutions and countries. My activities also extend to scientific societies, editorial work, [open-source software development](/software/), and, more recently, the integration of artificial intelligence into scientific and engineering practice.
 
-One example of public mathematical outreach is [BirthdayFractal](https://americocunhajr.github.io/BirthdayFractal/), an interactive exploration of Newton fractals generated from calendar dates, with accessible explanations and reproducible research code.
-
 ## <i class="ac-section-icon fas fa-compass" aria-hidden="true"></i> Leadership
 
 I serve as Editor of [*Nonlinear Dynamics*](https://link.springer.com/journal/11071){:target="_blank" rel="noopener"} and as Associate Editor of the [*Journal of Vibration and Acoustics*](https://asmedigitalcollection.asme.org/vibrationacoustics){:target="_blank" rel="noopener"} (ASME) and the [*Journal of Vibration Engineering & Technologies*](https://link.springer.com/journal/42417){:target="_blank" rel="noopener"} (Springer Nature). I previously served as an Affiliated Editor of [*PLOS ONE*](https://journals.plos.org/plosone/){:target="_blank" rel="noopener"}.
